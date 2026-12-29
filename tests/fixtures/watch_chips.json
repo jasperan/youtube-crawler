@@ -1,0 +1,781 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {
+       "videoPrimaryInfoRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "lofi hip hop radio 📚 beats to relax/study to"
+          }
+         ]
+        },
+        "viewCount": {
+         "videoViewCountRenderer": {
+          "viewCount": {
+           "simpleText": "651,847,125 views"
+          },
+          "shortViewCount": {
+           "simpleText": "651M views"
+          },
+          "originalViewCount": "0"
+         }
+        },
+        "videoActions": {
+         "menuRenderer": {
+          "items": [
+           {
+            "menuServiceItemRenderer": {
+             "text": {
+              "runs": [
+               {
+                "text": "Report"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "FLAG"
+             },
+             "serviceEndpoint": {
+              "showEngagementPanelEndpoint": {
+               "identifier": {
+                "tag": "PAabuse_report"
+               },
+               "globalConfiguration": {},
+               "engagementPanelPresentationConfigs": {
+                "engagementPanelPopupPresentationConfig": {
+                 "popupType": "PANEL_POPUP_TYPE_DIALOG"
+                }
+               }
+              }
+             }
+            }
+           }
+          ],
+          "topLevelButtons": [
+           {
+            "segmentedLikeDislikeButtonViewModel": {
+             "likeButtonViewModel": {
+              "likeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "3.4M",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "commandMetadata": {
+                         "webCommandMetadata": {
+                          "ignoreNavigation": true
+                         }
+                        },
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "commandMetadata": {
+                               "webCommandMetadata": {
+                                "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den&hl=en&ec=66426",
+                                "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                                "rootVe": 83769
+                               }
+                              },
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "commandMetadata": {
+                                 "webCommandMetadata": {
+                                  "sendPost": true,
+                                  "apiUrl": "/youtubei/v1/like/like"
+                                 }
+                                },
+                                "likeEndpoint": {
+                                 "status": "LIKE",
+                                 "target": {
+                                  "videoId": "jfKfPfyJRdk"
+                                 },
+                                 "likeParams": "Cg0KC2pmS2ZQZnlKUmRrIAAyDAj-kM3ZBhCJhoGMAw%3D%3D"
+                                }
+                               },
+                               "idamTag": "66426"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 3,475,806 other people",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button",
+                   "tooltip": "I like this"
+                  }
+                 },
+                 "identifier": "watch-like",
+                 "isTogglingDisabled": true
+                }
+               },
+               "likeStatusEntityKey": "EgtqZktmUGZ5SlJkayA-KAE%3D",
+               "likeStatusEntity": {
+                "key": "EgtqZktmUGZ5SlJkayA-KAE%3D",
+                "likeStatus": "INDIFFERENT"
+               }
+              }
+             },
+             "iconType": "LIKE_ICON_TYPE_UNKNOWN",
+             "likeCountEntity": {
+              "key": "unset_like_count_entity_key"
+             },
+             "dynamicLikeCountUpdateData": {
+              "updateStatusKey": "like_count_update_status_key",
+              "placeholderLikeCountValuesKey": "like_count_placeholder_values_key",
+              "updateDelayLoopId": "like_count_update_delay_loop_id",
+              "updateDelaySec": 5
+             },
+             "teasersOrderEntityKey": "EgtqZktmUGZ5SlJkayD8AygB"
+            }
+           },
+           {
+            "buttonViewModel": {
+             "iconName": "SHARE",
+             "title": "Share",
+             "onTap": {
+              "serialCommand": {
+               "commands": [
+                {
+                 "logGestureCommand": {
+                  "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                 }
+                },
+                {
+                 "innertubeCommand": {
+                  "commandMetadata": {
+                   "webCommandMetadata": {
+                    "sendPost": true,
+                    "apiUrl": "/youtubei/v1/share/get_share_panel"
+                   }
+                  },
+                  "shareEntityServiceEndpoint": {
+                   "commands": [
+                    {
+                     "openPopupAction": {
+                      "popup": {
+                       "unifiedSharePanelRenderer": {
+                        "showLoadingSpinner": true
+                       }
+                      },
+                      "popupType": "DIALOG",
+                      "beReused": true
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               ]
+              }
+             },
+             "accessibilityText": "Share",
+             "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+             "isFullWidth": false,
+             "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+             "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+             "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE",
+             "accessibilityId": "id.video.share.button",
+             "tooltip": "Share"
+            }
+           }
+          ],
+          "accessibility": {
+           "accessibilityData": {
+            "label": "More actions"
+           }
+          }
+         }
+        },
+        "dateText": {
+         "simpleText": "Streamed live on Jul 12, 2022"
+        },
+        "relativeDateText": {
+         "accessibility": {
+          "accessibilityData": {
+           "label": "Streamed 4 years ago"
+          }
+         },
+         "simpleText": "Streamed 4 years ago"
+        }
+       }
+      },
+      {
+       "videoSecondaryInfoRenderer": {
+        "owner": {
+         "videoOwnerRenderer": {
+          "title": {
+           "runs": [
+            {
+             "text": "Lofi Girl",
+             "navigationEndpoint": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "/channel/UCSJ4gkVC6NrvII8umztf0Ow",
+                "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                "rootVe": 3611,
+                "apiUrl": "/youtubei/v1/browse"
+               }
+              },
+              "browseEndpoint": {
+               "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+               "canonicalBaseUrl": "/channel/UCSJ4gkVC6NrvII8umztf0Ow"
+              }
+             }
+            }
+           ]
+          },
+          "navigationEndpoint": {
+           "commandMetadata": {
+            "webCommandMetadata": {
+             "url": "/@LofiGirl",
+             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+             "rootVe": 3611,
+             "apiUrl": "/youtubei/v1/browse"
+            }
+           },
+           "browseEndpoint": {
+            "browseId": "UCSJ4gkVC6NrvII8umztf0Ow",
+            "canonicalBaseUrl": "/@LofiGirl"
+           }
+          },
+          "subscriberCountText": {
+           "accessibility": {
+            "accessibilityData": {
+             "label": "15.8 million subscribers"
+            }
+           },
+           "simpleText": "15.8M subscribers"
+          },
+          "badges": [
+           {
+            "metadataBadgeRenderer": {
+             "icon": {
+              "iconType": "AUDIO_BADGE"
+             },
+             "style": "BADGE_STYLE_TYPE_VERIFIED_ARTIST",
+             "tooltip": "Official Artist Channel",
+             "accessibilityData": {
+              "label": "Official Artist Channel"
+             }
+            }
+           }
+          ],
+          "membershipButton": {
+           "timedAnimationButtonRenderer": {
+            "buttonRenderer": {
+             "buttonRenderer": {
+              "style": "STYLE_SUGGESTIVE",
+              "size": "SIZE_DEFAULT",
+              "isDisabled": false,
+              "text": {
+               "runs": [
+                {
+                 "text": "Join"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "commandMetadata": {
+                "webCommandMetadata": {
+                 "ignoreNavigation": true
+                }
+               },
+               "modalEndpoint": {
+                "modal": {
+                 "modalWithTitleAndButtonRenderer": {
+                  "title": {
+                   "runs": [
+                    {
+                     "text": "Want to join this channel?"
+                    }
+                   ]
+                  },
+                  "content": {
+                   "runs": [
+                    {
+                     "text": "Sign in to become a member."
+                    }
+                   ]
+                  },
+                  "button": {
+                   "buttonRenderer": {
+                    "style": "STYLE_BRAND",
+                    "size": "SIZE_DEFAULT",
+                    "isDisabled": false,
+                    "text": {
+                     "simpleText": "Sign in"
+                    },
+                    "navigationEndpoint": {
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fyoutubei%252Fv1%252Fnext%253FprettyPrint%253Dfalse&hl=en",
+                       "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                       "rootVe": 83769
+                      }
+                     },
+                     "signInEndpoint": {
+                      "hack": true
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "accessibilityData": {
+               "accessibilityData": {
+                "label": "Join this channel"
+               }
+              },
+              "targetId": "sponsorships-button"
+             }
+            }
+           }
+          }
+         }
+        },
+        "showMoreText": {
+         "simpleText": "...more"
+        },
+        "showLessText": {
+         "simpleText": "Show less"
+        },
+        "defaultExpanded": false,
+        "descriptionCollapsedLines": 3,
+        "showMoreCommand": {
+         "commandExecutorCommand": {
+          "commands": [
+           {
+            "changeEngagementPanelVisibilityAction": {
+             "targetId": "engagement-panel-structured-description",
+             "visibility": "ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"
+            }
+           },
+           {
+            "scrollToEngagementPanelCommand": {
+             "targetId": "engagement-panel-structured-description"
+            }
+           }
+          ]
+         }
+        },
+        "showLessCommand": {
+         "changeEngagementPanelVisibilityAction": {
+          "targetId": "engagement-panel-structured-description",
+          "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+         }
+        },
+        "attributedDescription": {
+         "content": "🎼 | Listen on Spotify, Apple music and more\n→  https://link.lofigirl.com/m/music\n\n🌎 | Lofi Girl on all social media\n→  https://link.lofigirl.com/m/Community\n\n🌐| Our Websites\n→  https://link.lofigirl.com/m/website\n\n👕 | Lofi Girl merch\n→  https://link.lofigirlshop.com/shop\n\n🎮 | Our video games\n→ https://link.lofigirl.com/m/games\n\n🎭 | Create your lofi avatar now\n→  https://lofigirl.com/generator/\n\n🎨 | Art by Lofi Studio (full list of artists here)\n→    / cuchqfxs08m  \n\n🤗 Thank you for listening, I hope you will have a good time here\n\n🧡All visuals and music in this video are 100% crafted by talented human artists, without the use of AI. We’re committed to delivering genuine, hand-made creations for our audience to enjoy.",
+         "commandRuns": [
+          {
+           "startIndex": 48,
+           "length": 33,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fmusic&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fmusic&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 121,
+           "length": 37,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2FCommunity&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2FCommunity&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 180,
+           "length": 35,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fwebsite&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fwebsite&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 241,
+           "length": 34,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirlshop.com%2Fshop&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirlshop.com%2Fshop&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 300,
+           "length": 33,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fgames&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flink.lofigirl.com%2Fm%2Fgames&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 371,
+           "length": 31,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flofigirl.com%2Fgenerator%2F&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Flofigirl.com%2Fgenerator%2F&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 459,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.instagram.com%2Fp%2FCuChqFXs08M%2F&v=jfKfPfyJRdk",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.instagram.com%2Fp%2FCuChqFXs08M%2F&v=jfKfPfyJRdk",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Instagram Channel Link: CuChqFXs08M"
+            }
+           }
+          }
+         ],
+         "decorationRuns": [
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 459,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                }
+               ]
+              }
+             }
+            }
+           }
+          }
+         ]
+        },
+        "headerRuns": [
+         {
+          "startIndex": 0,
+          "length": 48,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 48,
+          "length": 33,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 81,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 121,
+          "length": 37,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 158,
+          "length": 22,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 180,
+          "length": 35,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 215,
+          "length": 26,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 241,
+          "length": 34,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 275,
+          "length": 25,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 300,
+          "length": 33,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 333,
+          "length": 38,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 371,
+          "length": 31,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 402,
+          "length": 57,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 459,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 476,
+          "length": 259,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         }
+        ]
+       }
+      },
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "continuationItemRenderer": {
+           "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+           "continuationEndpoint": {
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "sendPost": true,
+              "apiUrl": "/youtubei/v1/next"
+             }
+            },
+            "continuationCommand": {
+             "token": "Eg0SC2pmS2ZQZnlKUmRrGAYyJSIRIgtqZktmUGZ5SlJkazAAeAJCEGNvbW1lbnRzLXNlY3Rpb24%3D",
+             "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+            }
+           }
+          }
+         }
+        ],
+        "header": {
+         "commentsHeaderRenderer": {
+          "countText": {
+           "runs": [
+            {
+             "text": "Comments"
+            }
+           ]
+          },
+          "screenReaderOnly": true
+         }
+        },
+        "sectionIdentifier": "comment-item-section",
+        "targetId": "comments-section"
+       }
+      }
+     ]
+    }
+   },
+   "autoplay": {
+    "autoplay": {
+     "sets": [
+      {
+       "mode": "NORMAL",
+       "autoplayVideo": {
+        "commandMetadata": {
+         "webCommandMetadata": {
+          "url": "/watch?v=_tV5LEBDs7w&start_radio=1&pp=QAFIAQ%3D%3D",
+          "webPageType": "WEB_PAGE_TYPE_WATCH",
+          "rootVe": 3832
+         }
+        },
+        "watchEndpoint": {
+         "videoId": "_tV5LEBDs7w",
+         "watchEndpointSupportedPrefetchConfig": {
+          "prefetchHintConfig": {
+           "prefetchPriority": 0,
+           "countdownUiRelativeSecondsPrefetchCondition": -3
+          }
+         }
+        }
+       }
+      }
+     ],
+     "countDownSecs": 5
+    }
+   }
+  }
+ },
+ "engagementPanels": [
+  {
+   "engagementPanelSectionListRenderer": {
+    "panelIdentifier": "engagement-panel-comments-section",
+    "header": {
+     "engagementPanelTitleHeaderRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Comments"
+        }
+       ]
+      },
+      "contextualInfo": {
+       "runs": [
+        {
+         "text": "322"
+        }
+       ]
+      },
+      "visibilityButton": {
+       "buttonRenderer": {
+        "style": "STYLE_DEFAULT",
+        "size": "SIZE_DEFAULT",
+        "icon": {
+         "iconType": "CLOSE"
+        },
+        "accessibilityData": {
+         "accessibilityData": {
+          "label": "Close"
+         }
+        },
+        "command": {
+         "hideEngagementPanelEndpoint": {
+          "panelIdentifier": "engagement-panel-comments-section"
+         }
+        }
+       }
+      }
+     }
+    },
+    "veType": 76278,
+    "targetId": "engagement-panel-comments-section",
+    "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+   }
+  }
+ ]
+}

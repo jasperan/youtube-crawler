@@ -1,0 +1,62 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "backgroundPromoRenderer": {
+           "title": {
+            "runs": [
+             {
+              "text": "Video unavailable"
+             }
+            ]
+           },
+           "bodyText": {
+            "runs": [
+             {
+              "text": "This video is no longer available because the YouTube account associated with this video has been terminated."
+             }
+            ]
+           },
+           "ctaButton": {
+            "buttonRenderer": {
+             "style": "STYLE_SUGGESTIVE",
+             "size": "SIZE_SMALL",
+             "text": {
+              "simpleText": "GO TO HOME"
+             },
+             "navigationEndpoint": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "/",
+                "webPageType": "WEB_PAGE_TYPE_BROWSE",
+                "rootVe": 3854,
+                "apiUrl": "/youtubei/v1/browse"
+               }
+              },
+              "browseEndpoint": {
+               "browseId": "FEwhat_to_watch"
+              }
+             }
+            }
+           },
+           "style": {
+            "value": "BACKGROUND_PROMO_STYLE_TYPE_FULL_HEIGHT"
+           }
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "engagementPanels": []
+}

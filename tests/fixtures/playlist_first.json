@@ -1,0 +1,610 @@
+{
+ "contents": {
+  "twoColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "itemSectionRenderer": {
+           "contents": [
+            {
+             "lockupViewModel": {
+              "contentImage": {
+               "thumbnailViewModel": {
+                "overlays": [
+                 {
+                  "thumbnailBottomOverlayViewModel": {
+                   "badges": [
+                    {
+                     "thumbnailBadgeViewModel": {
+                      "icon": {},
+                      "text": "5:37",
+                      "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                      "animationActivationTargetId": "2EIEH17FFwg",
+                      "animationActivationEntityKey": "Eh8veW91dHViZS9hcHAvd2F0Y2gvcGxheWVyX3N0YXRlIMMCKAE%3D",
+                      "lottieData": {
+                       "url": "https://www.gstatic.com/youtube/img/lottie/audio_indicator/audio_indicator_v2.json",
+                       "settings": {
+                        "loop": true,
+                        "autoplay": true
+                       }
+                      },
+                      "animatedText": "Now playing",
+                      "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+                      "inlinePlaybackBadgeData": {
+                       "replicateAsTimestamp": true
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 },
+                 {}
+                ]
+               }
+              },
+              "metadata": {
+               "lockupMetadataViewModel": {
+                "title": {
+                 "content": "Yoav - Adore Adore (official music video)"
+                },
+                "metadata": {
+                 "contentMetadataViewModel": {
+                  "metadataRows": [
+                   {
+                    "metadataParts": [
+                     {
+                      "text": {
+                       "content": "Yoavmusic",
+                       "commandRuns": [
+                        {
+                         "startIndex": 0,
+                         "length": 9,
+                         "onTap": {
+                          "innertubeCommand": {
+                           "commandMetadata": {
+                            "webCommandMetadata": {
+                             "url": "/channel/UCebWxtmbbNk7hKuwOatIDsg",
+                             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                             "rootVe": 3611,
+                             "apiUrl": "/youtubei/v1/browse"
+                            }
+                           },
+                           "browseEndpoint": {
+                            "browseId": "UCebWxtmbbNk7hKuwOatIDsg",
+                            "canonicalBaseUrl": "/channel/UCebWxtmbbNk7hKuwOatIDsg"
+                           }
+                          }
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "metadataParts": [
+                     {
+                      "text": {
+                       "content": "1.3M views"
+                      }
+                     },
+                     {
+                      "text": {
+                       "content": "18 years ago"
+                      },
+                      "accessibilityLabel": "18 years ago"
+                     }
+                    ]
+                   }
+                  ],
+                  "delimiter": " • "
+                 }
+                }
+               }
+              },
+              "contentId": "2EIEH17FFwg",
+              "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+             }
+            },
+            {
+             "lockupViewModel": {
+              "contentImage": {
+               "thumbnailViewModel": {
+                "overlays": [
+                 {
+                  "thumbnailBottomOverlayViewModel": {
+                   "badges": [
+                    {
+                     "thumbnailBadgeViewModel": {
+                      "icon": {},
+                      "text": "4:59",
+                      "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT",
+                      "animationActivationTargetId": "DWpX4We62dg",
+                      "animationActivationEntityKey": "Eh8veW91dHViZS9hcHAvd2F0Y2gvcGxheWVyX3N0YXRlIMMCKAE%3D",
+                      "lottieData": {
+                       "url": "https://www.gstatic.com/youtube/img/lottie/audio_indicator/audio_indicator_v2.json",
+                       "settings": {
+                        "loop": true,
+                        "autoplay": true
+                       }
+                      },
+                      "animatedText": "Now playing",
+                      "animationActivationEntitySelectorType": "THUMBNAIL_BADGE_ANIMATION_ENTITY_SELECTOR_TYPE_PLAYER_STATE",
+                      "inlinePlaybackBadgeData": {
+                       "replicateAsTimestamp": true
+                      }
+                     }
+                    }
+                   ]
+                  }
+                 },
+                 {}
+                ]
+               }
+              },
+              "metadata": {
+               "lockupMetadataViewModel": {
+                "title": {
+                 "content": "OVERWERK - Canon"
+                },
+                "metadata": {
+                 "contentMetadataViewModel": {
+                  "metadataRows": [
+                   {
+                    "metadataParts": [
+                     {
+                      "text": {
+                       "content": "OVERWERK",
+                       "commandRuns": [
+                        {
+                         "startIndex": 0,
+                         "length": 8,
+                         "onTap": {
+                          "innertubeCommand": {
+                           "commandMetadata": {
+                            "webCommandMetadata": {
+                             "url": "/channel/UCJPp8C9j1vIUWA4dSksfZ0g",
+                             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                             "rootVe": 3611,
+                             "apiUrl": "/youtubei/v1/browse"
+                            }
+                           },
+                           "browseEndpoint": {
+                            "browseId": "UCJPp8C9j1vIUWA4dSksfZ0g",
+                            "canonicalBaseUrl": "/channel/UCJPp8C9j1vIUWA4dSksfZ0g"
+                           }
+                          }
+                         }
+                        }
+                       ]
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "metadataParts": [
+                     {
+                      "text": {
+                       "content": "1.9M views"
+                      }
+                     },
+                     {
+                      "text": {
+                       "content": "11 years ago"
+                      },
+                      "accessibilityLabel": "11 years ago"
+                     }
+                    ]
+                   }
+                  ],
+                  "delimiter": " • "
+                 }
+                }
+               }
+              },
+              "contentId": "DWpX4We62dg",
+              "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+             }
+            },
+            {
+             "lockupViewModel": {
+              "contentImage": {
+               "thumbnailViewModel": {
+                "overlays": [
+                 {}
+                ]
+               }
+              },
+              "metadata": {
+               "lockupMetadataViewModel": {
+                "metadata": {
+                 "contentMetadataViewModel": {
+                  "metadataRows": [
+                   {
+                    "metadataParts": [
+                     {
+                      "text": {
+                       "content": "No views"
+                      }
+                     }
+                    ]
+                   }
+                  ],
+                  "delimiter": " • "
+                 }
+                }
+               }
+              },
+              "contentId": "slbfJtewzvE",
+              "contentType": "LOCKUP_CONTENT_TYPE_VIDEO"
+             }
+            },
+            {
+             "continuationItemViewModel": {
+              "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+              "continuationCommand": {
+               "innertubeCommand": {
+                "commandMetadata": {
+                 "webCommandMetadata": {
+                  "sendPost": true,
+                  "apiUrl": "/youtubei/v1/browse"
+                 }
+                },
+                "continuationCommand": {
+                 "token": "4qmFsgKBARIkVkxQTHBDOHBOQUhOX05McVQwVEV4djc2ak1UZGhwUTcyaENPGjRDQUY2SGxCVU9rTkhPR2xGUlZFeVQwUmpkMUpVU2tSUmFrMDBUWHBPUWs5RlJjSUdBZ2dBmgIiUExwQzhwTkFITl9OTHFUMFRFeHY3NmpNVGRocFE3MmhDTw%3D%3D",
+                 "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+                }
+               }
+              }
+             }
+            }
+           ],
+           "targetId": "PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO"
+          }
+         },
+         {
+          "continuationItemViewModel": {
+           "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+           "continuationCommand": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "sendPost": true,
+               "apiUrl": "/youtubei/v1/browse"
+              }
+             },
+             "continuationCommand": {
+              "token": "4qmFsgJbEiRWTFBMcEM4cE5BSE5fTkxxVDBURXh2NzZqTVRkaHBRNzJoQ08aDGtnRURDT01JNEFzQpoCJFZMUExwQzhwTkFITl9OTHFUMFRFeHY3NmpNVGRocFE3MmhDTw%3D%3D",
+              "request": "CONTINUATION_REQUEST_TYPE_BROWSE"
+             }
+            }
+           }
+          }
+         }
+        ],
+        "targetId": "VLPLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO",
+        "sectionListLayoutConfiguration": {
+         "layoutConfiguration": {
+          "responsiveContainerConfiguration": {
+           "responsiveSize": "RESPONSIVE_SIZE_COMPACT",
+           "responsiveMap": [
+            {
+             "containerSize": "CONTAINER_SIZE_NARROW",
+             "containerType": "CONTAINER_TYPE_VERTICAL_LIST",
+             "maxWidth": 599,
+             "minColumnSize": 310,
+             "minColumnCount": 1,
+             "maxColumnCount": 1,
+             "spacingConfiguration": {
+              "columnGap": 12,
+              "rowGap": 12,
+              "containerMarginTop": 12,
+              "containerMarginBottom": 12,
+              "containerMarginStart": 12,
+              "containerMarginEnd": 12
+             },
+             "columnMultiplier": 1,
+             "columnAdder": 0
+            },
+            {
+             "containerSize": "CONTAINER_SIZE_MEDIUM",
+             "containerType": "CONTAINER_TYPE_VERTICAL_LIST",
+             "maxWidth": 1023,
+             "minColumnSize": 310,
+             "minColumnCount": 1,
+             "maxColumnCount": 1,
+             "spacingConfiguration": {
+              "columnGap": 12,
+              "rowGap": 12,
+              "containerMarginTop": 16,
+              "containerMarginBottom": 16,
+              "containerMarginStart": 16,
+              "containerMarginEnd": 16
+             },
+             "columnMultiplier": 1,
+             "columnAdder": 0
+            },
+            {
+             "containerSize": "CONTAINER_SIZE_WIDE",
+             "containerType": "CONTAINER_TYPE_VERTICAL_LIST",
+             "maxWidth": 2047,
+             "minColumnSize": 310,
+             "minColumnCount": 1,
+             "maxColumnCount": 1,
+             "spacingConfiguration": {
+              "columnGap": 12,
+              "rowGap": 12,
+              "containerMarginTop": 16,
+              "containerMarginBottom": 16,
+              "containerMarginStart": 16,
+              "containerMarginEnd": 16
+             },
+             "columnMultiplier": 1,
+             "columnAdder": 0
+            }
+           ]
+          }
+         }
+        },
+        "webComponentHint": {
+         "componentVersion": "WEB_COMPONENT_VERSION_SHARED"
+        }
+       }
+      },
+      "tabIdentifier": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "alerts": [
+  {
+   "alertWithButtonRenderer": {
+    "type": "INFO",
+    "text": {
+     "simpleText": "Unavailable videos will be hidden during playback"
+    },
+    "dismissButton": {
+     "buttonRenderer": {
+      "style": "STYLE_DEFAULT",
+      "size": "SIZE_DEFAULT",
+      "isDisabled": false,
+      "icon": {
+       "iconType": "CLOSE"
+      },
+      "accessibilityData": {
+       "accessibilityData": {
+        "label": "Dismiss"
+       }
+      }
+     }
+    }
+   }
+  }
+ ],
+ "metadata": {
+  "playlistMetadataRenderer": {
+   "title": "asd",
+   "androidAppindexingLink": "android-app://com.google.android.youtube/http/www.youtube.com/playlist?list=PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO",
+   "iosAppindexingLink": "ios-app://544007664/vnd.youtube/www.youtube.com/playlist?list=PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO"
+  }
+ },
+ "sidebar": {
+  "playlistSidebarRenderer": {
+   "items": [
+    {
+     "playlistSidebarPrimaryInfoRenderer": {
+      "thumbnailRenderer": {
+       "playlistVideoThumbnailRenderer": {}
+      },
+      "title": {
+       "runs": [
+        {
+         "text": "asd",
+         "navigationEndpoint": {
+          "commandMetadata": {
+           "webCommandMetadata": {
+            "url": "/watch?v=2EIEH17FFwg&list=PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO&pp=iAQB",
+            "webPageType": "WEB_PAGE_TYPE_WATCH",
+            "rootVe": 3832
+           }
+          },
+          "watchEndpoint": {
+           "videoId": "2EIEH17FFwg",
+           "playlistId": "PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO",
+           "loggingContext": {
+            "vssLoggingContext": {
+             "serializedContextData": "GiJQTHBDOHBOQUhOX05McVQwVEV4djc2ak1UZGhwUTcyaENP"
+            }
+           }
+          }
+         }
+        }
+       ]
+      },
+      "stats": [
+       {
+        "runs": [
+         {
+          "text": "450"
+         },
+         {
+          "text": " videos"
+         }
+        ]
+       },
+       {
+        "simpleText": "4,091 views"
+       },
+       {
+        "runs": [
+         {
+          "text": "Last updated on "
+         },
+         {
+          "text": "May 19, 2026"
+         }
+        ]
+       }
+      ],
+      "thumbnailOverlays": [
+       {
+        "thumbnailOverlaySidePanelRenderer": {
+         "text": {
+          "simpleText": "PLAY ALL"
+         },
+         "icon": {
+          "iconType": "PLAY_ALL"
+         }
+        }
+       }
+      ],
+      "navigationEndpoint": {
+       "commandMetadata": {
+        "webCommandMetadata": {
+         "url": "/watch?v=2EIEH17FFwg&list=PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO&pp=iAQB",
+         "webPageType": "WEB_PAGE_TYPE_WATCH",
+         "rootVe": 3832
+        }
+       },
+       "watchEndpoint": {
+        "videoId": "2EIEH17FFwg",
+        "playlistId": "PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO",
+        "loggingContext": {
+         "vssLoggingContext": {
+          "serializedContextData": "GiJQTHBDOHBOQUhOX05McVQwVEV4djc2ak1UZGhwUTcyaENP"
+         }
+        }
+       }
+      },
+      "description": {},
+      "showMoreText": {
+       "runs": [
+        {
+         "text": "Show more"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "playlistSidebarSecondaryInfoRenderer": {
+      "videoOwner": {
+       "videoOwnerRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "NachoCTA",
+           "navigationEndpoint": {
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "url": "/@NachoCTA",
+              "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+              "rootVe": 3611,
+              "apiUrl": "/youtubei/v1/browse"
+             }
+            },
+            "browseEndpoint": {
+             "browseId": "UCe06V1OkpB2w_fNjlJOg4YQ",
+             "canonicalBaseUrl": "/@NachoCTA"
+            }
+           }
+          }
+         ]
+        },
+        "navigationEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "url": "/@NachoCTA",
+           "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+           "rootVe": 3611,
+           "apiUrl": "/youtubei/v1/browse"
+          }
+         },
+         "browseEndpoint": {
+          "browseId": "UCe06V1OkpB2w_fNjlJOg4YQ",
+          "canonicalBaseUrl": "/@NachoCTA"
+         }
+        }
+       }
+      },
+      "button": {
+       "buttonRenderer": {
+        "style": "STYLE_DESTRUCTIVE",
+        "size": "SIZE_DEFAULT",
+        "isDisabled": false,
+        "text": {
+         "runs": [
+          {
+           "text": "Subscribe"
+          }
+         ]
+        },
+        "navigationEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "ignoreNavigation": true
+          }
+         },
+         "modalEndpoint": {
+          "modal": {
+           "modalWithTitleAndButtonRenderer": {
+            "title": {
+             "simpleText": "Want to subscribe to this channel?"
+            },
+            "content": {
+             "simpleText": "Sign in to subscribe to this channel."
+            },
+            "button": {
+             "buttonRenderer": {
+              "style": "STYLE_MONO_FILLED",
+              "size": "SIZE_DEFAULT",
+              "isDisabled": false,
+              "text": {
+               "simpleText": "Sign in"
+              },
+              "navigationEndpoint": {
+               "commandMetadata": {
+                "webCommandMetadata": {
+                 "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fplaylist%253Flist%253DPLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO%26continue_action%3DQVBBeU1hZ2EwNkZkRTljZ3pReVdUQlkzNzhuNnxBTnNnTVlTdFpCSVNlRklZaHlYUzJSNGp0VEQtMXpVdmdWaGtFQUp3d0t3WGNyaTVyVEg2cDJxRl9qRTVtZnAyeU5acWhsanVfN0NKNjhOOWk5S2loWGMxa2d5WkVyZmcyTERzaGlxSlVPOU5ReGF3N3Vab0ljQnVyVmFmWUtEYXJGMDcwVzBmXzJkYWYzUDVpeDBUSm5hcVl4TS1nRHFieFNuX003SlFhZU1Xak80MDVlSmxYMUlDQ3R3&hl=en&ec=66429",
+                 "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                 "rootVe": 83769
+                }
+               },
+               "signInEndpoint": {
+                "nextEndpoint": {
+                 "commandMetadata": {
+                  "webCommandMetadata": {
+                   "url": "/playlist?list=PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO",
+                   "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+                   "rootVe": 5754,
+                   "apiUrl": "/youtubei/v1/browse"
+                  }
+                 },
+                 "browseEndpoint": {
+                  "browseId": "VLPLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO"
+                 }
+                },
+                "continueAction": "QVBBeU1hZ2EwNkZkRTljZ3pReVdUQlkzNzhuNnxBTnNnTVlTdFpCSVNlRklZaHlYUzJSNGp0VEQtMXpVdmdWaGtFQUp3d0t3WGNyaTVyVEg2cDJxRl9qRTVtZnAyeU5acWhsanVfN0NKNjhOOWk5S2loWGMxa2d5WkVyZmcyTERzaGlxSlVPOU5ReGF3N3Vab0ljQnVyVmFmWUtEYXJGMDcwVzBmXzJkYWYzUDVpeDBUSm5hcVl4TS1nRHFieFNuX003SlFhZU1Xak80MDVlSmxYMUlDQ3R3",
+                "idamTag": "66429"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,617 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {
+       "videoPrimaryInfoRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "LIVE: Trump threatens further action after US strikes Cuba | BBC News"
+          }
+         ]
+        },
+        "viewCount": {
+         "videoViewCountRenderer": {
+          "viewCount": {
+           "simpleText": "1,185,504 views"
+          },
+          "extraShortViewCount": {
+           "accessibility": {
+            "accessibilityData": {
+             "label": "1,185,504 views"
+            }
+           },
+           "simpleText": "1.1M"
+          },
+          "entityKey": "EgtFMXY0RDdvQzQ2OCDCASgB",
+          "originalViewCount": "1185504"
+         }
+        },
+        "videoActions": {
+         "menuRenderer": {
+          "items": [
+           {
+            "menuServiceItemRenderer": {
+             "text": {
+              "runs": [
+               {
+                "text": "Report"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "FLAG"
+             },
+             "serviceEndpoint": {
+              "showEngagementPanelEndpoint": {
+               "identifier": {
+                "tag": "PAabuse_report"
+               },
+               "globalConfiguration": {},
+               "engagementPanelPresentationConfigs": {
+                "engagementPanelPopupPresentationConfig": {
+                 "popupType": "PANEL_POPUP_TYPE_DIALOG"
+                }
+               }
+              }
+             }
+            }
+           }
+          ],
+          "topLevelButtons": [
+           {
+            "segmentedLikeDislikeButtonViewModel": {
+             "likeButtonViewModel": {
+              "likeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "4.8K",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "commandMetadata": {
+                         "webCommandMetadata": {
+                          "ignoreNavigation": true
+                         }
+                        },
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "commandMetadata": {
+                               "webCommandMetadata": {
+                                "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den&hl=en&ec=66426",
+                                "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                                "rootVe": 83769
+                               }
+                              },
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "commandMetadata": {
+                                 "webCommandMetadata": {
+                                  "sendPost": true,
+                                  "apiUrl": "/youtubei/v1/like/like"
+                                 }
+                                },
+                                "likeEndpoint": {
+                                 "status": "LIKE",
+                                 "target": {
+                                  "videoId": "E1v4D7oC468"
+                                 },
+                                 "likeParams": "Cg0KC0UxdjREN29DNDY4IAAyDAj_kM3ZBhCiv9icAg%3D%3D"
+                                }
+                               },
+                               "idamTag": "66426"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 4,888 other people",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button",
+                   "tooltip": "I like this"
+                  }
+                 },
+                 "identifier": "watch-like",
+                 "isTogglingDisabled": true
+                }
+               },
+               "likeStatusEntityKey": "EgtFMXY0RDdvQzQ2OCA-KAE%3D",
+               "likeStatusEntity": {
+                "key": "EgtFMXY0RDdvQzQ2OCA-KAE%3D",
+                "likeStatus": "INDIFFERENT"
+               }
+              }
+             },
+             "iconType": "LIKE_ICON_TYPE_UNKNOWN",
+             "likeCountEntity": {
+              "key": "EgtFMXY0RDdvQzQ2OCC9AygB",
+              "likeCountIfLiked": {
+               "content": "4.8K"
+              },
+              "likeCountIfDisliked": {
+               "content": "4.8K"
+              },
+              "likeCountIfIndifferent": {
+               "content": "4.8K"
+              },
+              "expandedLikeCountIfLiked": {
+               "content": "4,888"
+              },
+              "expandedLikeCountIfDisliked": {
+               "content": "4,887"
+              },
+              "expandedLikeCountIfIndifferent": {
+               "content": "4,887"
+              },
+              "likeCountLabel": {
+               "content": "Likes"
+              },
+              "likeButtonA11yText": {
+               "content": "like this video along with 4,888 other people"
+              },
+              "likeCountIfLikedNumber": "4888",
+              "likeCountIfDislikedNumber": "4887",
+              "likeCountIfIndifferentNumber": "4887",
+              "shouldExpandLikeCount": true,
+              "sentimentFactoidA11yTextIfLiked": {
+               "content": "4,888 likes"
+              },
+              "sentimentFactoidA11yTextIfDisliked": {
+               "content": "4,887 likes"
+              }
+             },
+             "dynamicLikeCountUpdateData": {
+              "updateStatusKey": "like_count_update_status_key",
+              "placeholderLikeCountValuesKey": "like_count_placeholder_values_key",
+              "updateDelayLoopId": "like_count_update_delay_loop_id",
+              "updateDelaySec": 5
+             },
+             "teasersOrderEntityKey": "EgtFMXY0RDdvQzQ2OCD8AygB"
+            }
+           },
+           {
+            "buttonViewModel": {
+             "iconName": "SHARE",
+             "title": "Share",
+             "onTap": {
+              "serialCommand": {
+               "commands": [
+                {
+                 "logGestureCommand": {
+                  "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                 }
+                },
+                {
+                 "innertubeCommand": {
+                  "commandMetadata": {
+                   "webCommandMetadata": {
+                    "sendPost": true,
+                    "apiUrl": "/youtubei/v1/share/get_share_panel"
+                   }
+                  },
+                  "shareEntityServiceEndpoint": {
+                   "commands": [
+                    {
+                     "openPopupAction": {
+                      "popup": {
+                       "unifiedSharePanelRenderer": {
+                        "showLoadingSpinner": true
+                       }
+                      },
+                      "popupType": "DIALOG",
+                      "beReused": true
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               ]
+              }
+             },
+             "accessibilityText": "Share",
+             "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+             "isFullWidth": false,
+             "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+             "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+             "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE",
+             "accessibilityId": "id.video.share.button",
+             "tooltip": "Share"
+            }
+           }
+          ],
+          "accessibility": {
+           "accessibilityData": {
+            "label": "More actions"
+           }
+          }
+         }
+        },
+        "updatedMetadataEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "sendPost": true,
+           "apiUrl": "/youtubei/v1/updated_metadata"
+          }
+         },
+         "updatedMetadataEndpoint": {
+          "videoId": "E1v4D7oC468",
+          "initialDelayMs": 300000
+         }
+        },
+        "dateText": {
+         "simpleText": "Streamed live 21 hours ago"
+        },
+        "relativeDateText": {
+         "accessibility": {
+          "accessibilityData": {
+           "label": "Streamed 21 hours ago"
+          }
+         },
+         "simpleText": "Streamed 21 hours ago"
+        }
+       }
+      },
+      {
+       "videoSecondaryInfoRenderer": {
+        "owner": {
+         "videoOwnerRenderer": {
+          "title": {
+           "runs": [
+            {
+             "text": "BBC News",
+             "navigationEndpoint": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "/@BBCNews",
+                "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                "rootVe": 3611,
+                "apiUrl": "/youtubei/v1/browse"
+               }
+              },
+              "browseEndpoint": {
+               "browseId": "UC16niRr50-MSBwiO3YDb3RA",
+               "canonicalBaseUrl": "/@BBCNews"
+              }
+             }
+            }
+           ]
+          },
+          "navigationEndpoint": {
+           "commandMetadata": {
+            "webCommandMetadata": {
+             "url": "/@BBCNews",
+             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+             "rootVe": 3611,
+             "apiUrl": "/youtubei/v1/browse"
+            }
+           },
+           "browseEndpoint": {
+            "browseId": "UC16niRr50-MSBwiO3YDb3RA",
+            "canonicalBaseUrl": "/@BBCNews"
+           }
+          },
+          "subscriberCountText": {
+           "accessibility": {
+            "accessibilityData": {
+             "label": "20.4 million subscribers"
+            }
+           },
+           "simpleText": "20.4M subscribers"
+          },
+          "badges": [
+           {
+            "metadataBadgeRenderer": {
+             "icon": {
+              "iconType": "CHECK_CIRCLE_THICK"
+             },
+             "style": "BADGE_STYLE_TYPE_VERIFIED",
+             "tooltip": "Verified",
+             "accessibilityData": {
+              "label": "Verified"
+             }
+            }
+           }
+          ]
+         }
+        },
+        "showMoreText": {
+         "simpleText": "...more"
+        },
+        "showLessText": {
+         "simpleText": "Show less"
+        },
+        "defaultExpanded": false,
+        "descriptionCollapsedLines": 3,
+        "showMoreCommand": {
+         "commandExecutorCommand": {
+          "commands": [
+           {
+            "changeEngagementPanelVisibilityAction": {
+             "targetId": "engagement-panel-structured-description",
+             "visibility": "ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"
+            }
+           },
+           {
+            "scrollToEngagementPanelCommand": {
+             "targetId": "engagement-panel-structured-description"
+            }
+           }
+          ]
+         }
+        },
+        "showLessCommand": {
+         "changeEngagementPanelVisibilityAction": {
+          "targetId": "engagement-panel-structured-description",
+          "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+         }
+        },
+        "attributedDescription": {
+         "content": "Donald Trump says the US has carried out a military strike on Cuba.\n\nHe says the \"precision strike\" has \"destroyed the military facility and naval shipyard in the Port of Havana\".\n\nTrump says Cuba has been \"been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States\".\n\n\"Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed,\" he says.\n\nThe Cuban government says the attack violates international law - the country's president calls the attack \"limited\" but \"completely unjustified\".\n\nThe country's communications ministry said the strikes are a \"violation of international law\".\n\nSubscribe to our channel here: https://bbc.in/bbcnews\n\nFor the latest news download the BBC News app or visit BBC.com/news\n\n#Cuba #BBCNews",
+         "commandRuns": [
+          {
+           "startIndex": 769,
+           "length": 22,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fbbc.in%2Fbbcnews&v=E1v4D7oC468",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fbbc.in%2Fbbcnews&v=E1v4D7oC468",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 862,
+           "length": 5,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/hashtag/cuba",
+               "webPageType": "WEB_PAGE_TYPE_BROWSE",
+               "rootVe": 6827,
+               "apiUrl": "/youtubei/v1/browse"
+              }
+             },
+             "browseEndpoint": {
+              "browseId": "FEhashtag"
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 868,
+           "length": 8,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/hashtag/bbcnews",
+               "webPageType": "WEB_PAGE_TYPE_BROWSE",
+               "rootVe": 6827,
+               "apiUrl": "/youtubei/v1/browse"
+              }
+             },
+             "browseEndpoint": {
+              "browseId": "FEhashtag"
+             }
+            }
+           }
+          }
+         ]
+        },
+        "headerRuns": [
+         {
+          "startIndex": 0,
+          "length": 769,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 769,
+          "length": 22,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 791,
+          "length": 71,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 862,
+          "length": 5,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 867,
+          "length": 1,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 868,
+          "length": 8,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         }
+        ]
+       }
+      },
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "continuationItemRenderer": {
+           "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+           "continuationEndpoint": {
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "sendPost": true,
+              "apiUrl": "/youtubei/v1/next"
+             }
+            },
+            "continuationCommand": {
+             "token": "Eg0SC0UxdjREN29DNDY4GAYyJSIRIgtFMXY0RDdvQzQ2ODAAeAJCEGNvbW1lbnRzLXNlY3Rpb24%3D",
+             "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+            }
+           }
+          }
+         }
+        ],
+        "header": {
+         "commentsHeaderRenderer": {
+          "countText": {
+           "runs": [
+            {
+             "text": "Comments"
+            }
+           ]
+          },
+          "screenReaderOnly": true
+         }
+        },
+        "sectionIdentifier": "comment-item-section",
+        "targetId": "comments-section"
+       }
+      }
+     ]
+    }
+   },
+   "autoplay": {
+    "autoplay": {
+     "sets": [
+      {
+       "mode": "NORMAL",
+       "autoplayVideo": {
+        "commandMetadata": {
+         "webCommandMetadata": {
+          "url": "/watch?v=nB_BL0U5d-c&pp=QAFIAQ%3D%3D",
+          "webPageType": "WEB_PAGE_TYPE_WATCH",
+          "rootVe": 3832
+         }
+        },
+        "watchEndpoint": {
+         "videoId": "nB_BL0U5d-c",
+         "watchEndpointSupportedPrefetchConfig": {
+          "prefetchHintConfig": {
+           "prefetchPriority": 0,
+           "countdownUiRelativeSecondsPrefetchCondition": -3
+          }
+         }
+        }
+       }
+      }
+     ],
+     "countDownSecs": 5
+    }
+   },
+   "conversationBar": {
+    "conversationBarRenderer": {
+     "availabilityMessage": {
+      "messageRenderer": {
+       "text": {
+        "runs": [
+         {
+          "text": "Live chat replay was turned off for this video."
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "engagementPanels": [
+  {
+   "engagementPanelSectionListRenderer": {
+    "panelIdentifier": "engagement-panel-comments-section",
+    "header": {
+     "engagementPanelTitleHeaderRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Comments"
+        }
+       ]
+      },
+      "contextualInfo": {
+       "runs": [
+        {
+         "text": "139"
+        }
+       ]
+      },
+      "visibilityButton": {
+       "buttonRenderer": {
+        "style": "STYLE_DEFAULT",
+        "size": "SIZE_DEFAULT",
+        "icon": {
+         "iconType": "CLOSE"
+        },
+        "accessibilityData": {
+         "accessibilityData": {
+          "label": "Close"
+         }
+        },
+        "command": {
+         "hideEngagementPanelEndpoint": {
+          "panelIdentifier": "engagement-panel-comments-section"
+         }
+        }
+       }
+      }
+     }
+    },
+    "veType": 76278,
+    "targetId": "engagement-panel-comments-section",
+    "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+   }
+  }
+ ]
+}
