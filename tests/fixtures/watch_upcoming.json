@@ -1,0 +1,946 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {
+       "videoPrimaryInfoRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "Morocco Now Dialogues: Investing in Morocco - Shaping the Next Global Economy"
+          }
+         ]
+        },
+        "viewCount": {
+         "videoViewCountRenderer": {
+          "viewCount": {
+           "runs": [
+            {
+             "text": "1 waiting"
+            }
+           ]
+          },
+          "isLive": true,
+          "originalViewCount": "1"
+         }
+        },
+        "videoActions": {
+         "menuRenderer": {
+          "items": [
+           {
+            "menuServiceItemRenderer": {
+             "text": {
+              "runs": [
+               {
+                "text": "Report"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "FLAG"
+             },
+             "serviceEndpoint": {
+              "showEngagementPanelEndpoint": {
+               "identifier": {
+                "tag": "PAabuse_report"
+               },
+               "globalConfiguration": {},
+               "engagementPanelPresentationConfigs": {
+                "engagementPanelPopupPresentationConfig": {
+                 "popupType": "PANEL_POPUP_TYPE_DIALOG"
+                }
+               }
+              }
+             }
+            }
+           }
+          ],
+          "topLevelButtons": [
+           {
+            "segmentedLikeDislikeButtonViewModel": {
+             "likeButtonViewModel": {
+              "likeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "1",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "commandMetadata": {
+                         "webCommandMetadata": {
+                          "ignoreNavigation": true
+                         }
+                        },
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "commandMetadata": {
+                               "webCommandMetadata": {
+                                "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den&hl=en&ec=66426",
+                                "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                                "rootVe": 83769
+                               }
+                              },
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "commandMetadata": {
+                                 "webCommandMetadata": {
+                                  "sendPost": true,
+                                  "apiUrl": "/youtubei/v1/like/like"
+                                 }
+                                },
+                                "likeEndpoint": {
+                                 "status": "LIKE",
+                                 "target": {
+                                  "videoId": "za_zXmBiaW0"
+                                 },
+                                 "likeParams": "Cg0KC3phX3pYbUJpYVcwIAAyDAj9kM3ZBhC3lY6QAw%3D%3D"
+                                }
+                               },
+                               "idamTag": "66426"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 1 other person",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button",
+                   "tooltip": "I like this"
+                  }
+                 },
+                 "identifier": "watch-like",
+                 "isTogglingDisabled": true
+                }
+               },
+               "likeStatusEntityKey": "Egt6YV96WG1CaWFXMCA-KAE%3D",
+               "likeStatusEntity": {
+                "key": "Egt6YV96WG1CaWFXMCA-KAE%3D",
+                "likeStatus": "INDIFFERENT"
+               }
+              }
+             },
+             "iconType": "LIKE_ICON_TYPE_UNKNOWN",
+             "likeCountEntity": {
+              "key": "unset_like_count_entity_key"
+             },
+             "dynamicLikeCountUpdateData": {
+              "updateStatusKey": "like_count_update_status_key",
+              "placeholderLikeCountValuesKey": "like_count_placeholder_values_key",
+              "updateDelayLoopId": "like_count_update_delay_loop_id",
+              "updateDelaySec": 5
+             },
+             "teasersOrderEntityKey": "Egt6YV96WG1CaWFXMCD8AygB"
+            }
+           },
+           {
+            "buttonViewModel": {
+             "iconName": "SHARE",
+             "title": "Share",
+             "onTap": {
+              "serialCommand": {
+               "commands": [
+                {
+                 "logGestureCommand": {
+                  "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                 }
+                },
+                {
+                 "innertubeCommand": {
+                  "commandMetadata": {
+                   "webCommandMetadata": {
+                    "sendPost": true,
+                    "apiUrl": "/youtubei/v1/share/get_share_panel"
+                   }
+                  },
+                  "shareEntityServiceEndpoint": {
+                   "commands": [
+                    {
+                     "openPopupAction": {
+                      "popup": {
+                       "unifiedSharePanelRenderer": {
+                        "showLoadingSpinner": true
+                       }
+                      },
+                      "popupType": "DIALOG",
+                      "beReused": true
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               ]
+              }
+             },
+             "accessibilityText": "Share",
+             "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+             "isFullWidth": false,
+             "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+             "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+             "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE",
+             "accessibilityId": "id.video.share.button",
+             "tooltip": "Share"
+            }
+           }
+          ],
+          "accessibility": {
+           "accessibilityData": {
+            "label": "More actions"
+           }
+          }
+         }
+        },
+        "updatedMetadataEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "sendPost": true,
+           "apiUrl": "/youtubei/v1/updated_metadata"
+          }
+         },
+         "updatedMetadataEndpoint": {
+          "videoId": "za_zXmBiaW0",
+          "initialDelayMs": 30000
+         }
+        },
+        "dateText": {
+         "simpleText": "Scheduled for Jan 20, 2027"
+        }
+       }
+      },
+      {
+       "videoSecondaryInfoRenderer": {
+        "owner": {
+         "videoOwnerRenderer": {
+          "title": {
+           "runs": [
+            {
+             "text": "euronews",
+             "navigationEndpoint": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "/@euronews",
+                "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                "rootVe": 3611,
+                "apiUrl": "/youtubei/v1/browse"
+               }
+              },
+              "browseEndpoint": {
+               "browseId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+               "canonicalBaseUrl": "/@euronews"
+              }
+             }
+            }
+           ]
+          },
+          "navigationEndpoint": {
+           "commandMetadata": {
+            "webCommandMetadata": {
+             "url": "/@euronews",
+             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+             "rootVe": 3611,
+             "apiUrl": "/youtubei/v1/browse"
+            }
+           },
+           "browseEndpoint": {
+            "browseId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+            "canonicalBaseUrl": "/@euronews"
+           }
+          },
+          "subscriberCountText": {
+           "accessibility": {
+            "accessibilityData": {
+             "label": "2.6 million subscribers"
+            }
+           },
+           "simpleText": "2.6M subscribers"
+          },
+          "badges": [
+           {
+            "metadataBadgeRenderer": {
+             "icon": {
+              "iconType": "CHECK_CIRCLE_THICK"
+             },
+             "style": "BADGE_STYLE_TYPE_VERIFIED",
+             "tooltip": "Verified",
+             "accessibilityData": {
+              "label": "Verified"
+             }
+            }
+           }
+          ],
+          "membershipButton": {
+           "timedAnimationButtonRenderer": {
+            "buttonRenderer": {
+             "buttonRenderer": {
+              "style": "STYLE_SUGGESTIVE",
+              "size": "SIZE_DEFAULT",
+              "isDisabled": false,
+              "text": {
+               "runs": [
+                {
+                 "text": "Join"
+                }
+               ]
+              },
+              "navigationEndpoint": {
+               "commandMetadata": {
+                "webCommandMetadata": {
+                 "ignoreNavigation": true
+                }
+               },
+               "modalEndpoint": {
+                "modal": {
+                 "modalWithTitleAndButtonRenderer": {
+                  "title": {
+                   "runs": [
+                    {
+                     "text": "Want to join this channel?"
+                    }
+                   ]
+                  },
+                  "content": {
+                   "runs": [
+                    {
+                     "text": "Sign in to become a member."
+                    }
+                   ]
+                  },
+                  "button": {
+                   "buttonRenderer": {
+                    "style": "STYLE_BRAND",
+                    "size": "SIZE_DEFAULT",
+                    "isDisabled": false,
+                    "text": {
+                     "simpleText": "Sign in"
+                    },
+                    "navigationEndpoint": {
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fyoutubei%252Fv1%252Fnext%253FprettyPrint%253Dfalse&hl=en",
+                       "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                       "rootVe": 83769
+                      }
+                     },
+                     "signInEndpoint": {
+                      "hack": true
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "accessibilityData": {
+               "accessibilityData": {
+                "label": "Join this channel"
+               }
+              },
+              "targetId": "sponsorships-button"
+             }
+            }
+           }
+          }
+         }
+        },
+        "showMoreText": {
+         "simpleText": "...more"
+        },
+        "showLessText": {
+         "simpleText": "Show less"
+        },
+        "defaultExpanded": false,
+        "descriptionCollapsedLines": 3,
+        "showMoreCommand": {
+         "commandExecutorCommand": {
+          "commands": [
+           {
+            "changeEngagementPanelVisibilityAction": {
+             "targetId": "engagement-panel-structured-description",
+             "visibility": "ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"
+            }
+           },
+           {
+            "scrollToEngagementPanelCommand": {
+             "targetId": "engagement-panel-structured-description"
+            }
+           }
+          ]
+         }
+        },
+        "showLessCommand": {
+         "changeEngagementPanelVisibilityAction": {
+          "targetId": "engagement-panel-structured-description",
+          "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+         }
+        },
+        "attributedDescription": {
+         "content": "Hosted by AMDIE (Moroccan Agency for Investment and Export Development) and powered by Euronews\nA dedicated Davos gathering bringing together government representatives, business leaders and investors to examine Morocco's emergence as a strategic international investment hub, its industrial transformation and its ambitions across key sectors of the global economy.\n\n⬇️ Always stay informed ⬇️\n👉 Follow all the news on 📲  https://euronews.com\n👉 Subscribe ►    / @euronews   \n👉 Watch our LIVE here:    / euronews  \n\n🌎 Follow us:\nFacebook:   / euronews   \nTwitter:     / euronews   \nInstagram:     / euronews.tv    \n\n📌 Subscribe to our thematic channels:\nNoComment: https://www.youtube.com/c/nocommenttv...\nEuronews Green: http://bit.ly/2sMsaDB\nEuronews Next: https://www.youtube.com/c/EuronewsNex...\nEuronews Travel: https://www.youtube.com/c/EuronewsTra...\n\nDownload our new app to receive all the latest updates from Europe’s newsroom: https://apps.eur.ws/8HQ4",
+         "commandRuns": [
+          {
+           "startIndex": 425,
+           "length": 20,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Feuronews.com%2F&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Feuronews.com%2F&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 461,
+           "length": 16,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "/channel/UCSrZ3UV4jOidv8ppoVuvW9Q",
+               "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+               "rootVe": 3611,
+               "apiUrl": "/youtubei/v1/browse"
+              }
+             },
+             "browseEndpoint": {
+              "browseId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+              "canonicalBaseUrl": "/channel/UCSrZ3UV4jOidv8ppoVuvW9Q"
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "YouTube Channel Link: @euronews"
+            }
+           }
+          },
+          {
+           "startIndex": 503,
+           "length": 15,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/c/euronews/live",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/c/euronews/live",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "YouTube Channel Link: euronews"
+            }
+           }
+          },
+          {
+           "startIndex": 544,
+           "length": 14,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.facebook.com%2Feuronews&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.facebook.com%2Feuronews&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Facebook Channel Link: euronews"
+            }
+           }
+          },
+          {
+           "startIndex": 571,
+           "length": 14,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Ftwitter.com%2Feuronews&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Ftwitter.com%2Feuronews&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Twitter Channel Link: euronews"
+            }
+           }
+          },
+          {
+           "startIndex": 600,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.instagram.com%2Feuronews.tv%2F&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.instagram.com%2Feuronews.tv%2F&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Instagram Channel Link: euronews.tv"
+            }
+           }
+          },
+          {
+           "startIndex": 671,
+           "length": 40,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/c/nocommenttv?sub_confirmation=1",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/c/nocommenttv?sub_confirmation=1",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 728,
+           "length": 21,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=http%3A%2F%2Fbit.ly%2F2sMsaDB&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=http%3A%2F%2Fbit.ly%2F2sMsaDB&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 765,
+           "length": 40,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/c/EuronewsNext?sub_confirmation=1",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/c/EuronewsNext?sub_confirmation=1",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 823,
+           "length": 40,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/c/EuronewsTravel?sub_confirmation=1",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/c/EuronewsTravel?sub_confirmation=1",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 944,
+           "length": 24,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fapps.eur.ws%2F8HQ4&v=za_zXmBiaW0",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fapps.eur.ws%2F8HQ4&v=za_zXmBiaW0",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          }
+         ],
+         "decorationRuns": [
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 461,
+             "length": 16,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 503,
+             "length": 15,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 544,
+             "length": 14,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 571,
+             "length": 14,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 600,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          }
+         ]
+        },
+        "headerRuns": [
+         {
+          "startIndex": 0,
+          "length": 425,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 425,
+          "length": 20,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 445,
+          "length": 16,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 461,
+          "length": 16,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 477,
+          "length": 26,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 503,
+          "length": 15,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 518,
+          "length": 26,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 544,
+          "length": 14,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 558,
+          "length": 13,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 571,
+          "length": 14,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 585,
+          "length": 15,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 600,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 617,
+          "length": 54,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 671,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 711,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 728,
+          "length": 21,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 749,
+          "length": 16,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 765,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 805,
+          "length": 18,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 823,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 863,
+          "length": 81,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 944,
+          "length": 24,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "autoplay": {
+    "autoplay": {
+     "sets": [
+      {
+       "mode": "NORMAL",
+       "autoplayVideo": {
+        "commandMetadata": {
+         "webCommandMetadata": {
+          "url": "/watch?v=Esa2o1wjoYk&pp=QAFIAQ%3D%3D",
+          "webPageType": "WEB_PAGE_TYPE_WATCH",
+          "rootVe": 3832
+         }
+        },
+        "watchEndpoint": {
+         "videoId": "Esa2o1wjoYk",
+         "watchEndpointSupportedPrefetchConfig": {
+          "prefetchHintConfig": {
+           "prefetchPriority": 0,
+           "countdownUiRelativeSecondsPrefetchCondition": -3
+          }
+         }
+        }
+       }
+      }
+     ],
+     "countDownSecs": 5
+    }
+   },
+   "conversationBar": {
+    "conversationBarRenderer": {
+     "availabilityMessage": {
+      "messageRenderer": {
+       "text": {
+        "runs": [
+         {
+          "text": "Chat is disabled for this live stream."
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "engagementPanels": []
+}

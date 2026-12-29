@@ -1,0 +1,370 @@
+{
+ "contents": {
+  "twoColumnBrowseResultsRenderer": {
+   "tabs": [
+    {
+     "tabRenderer": {
+      "selected": true,
+      "content": {
+       "sectionListRenderer": {
+        "contents": [
+         {
+          "itemSectionRenderer": {
+           "contents": [
+            {
+             "richGridRenderer": {
+              "contents": [
+               {
+                "richItemRenderer": {
+                 "content": {
+                  "shortsLockupViewModel": {
+                   "entityId": "95E2710EB41A825A",
+                   "accessibilityText": "16 ants on a circle, 391 thousand views - play Short",
+                   "onTap": {
+                    "innertubeCommand": {
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "url": "/shorts/FRxrnyYaNuc",
+                       "webPageType": "WEB_PAGE_TYPE_SHORTS",
+                       "rootVe": 37414
+                      }
+                     },
+                     "reelWatchEndpoint": {
+                      "videoId": "FRxrnyYaNuc",
+                      "playlistId": "UUSHYO_jab_esuFRV4b17AJtAw",
+                      "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+                      "loggingContext": {
+                       "vssLoggingContext": {
+                        "serializedContextData": "CgIIDBoaVVVTSFlPX2phYl9lc3VGUlY0YjE3QUp0QXc%3D"
+                       },
+                       "qoeLoggingContext": {
+                        "serializedContextData": "CgIIDA%3D%3D"
+                       }
+                      }
+                     }
+                    }
+                   },
+                   "indexInCollection": 0,
+                   "menuOnTapA11yLabel": "More actions",
+                   "overlayMetadata": {
+                    "primaryText": {
+                     "content": "16 ants on a circle"
+                    },
+                    "secondRow": {
+                     "metadataParts": [
+                      {
+                       "text": {
+                        "content": "391K views"
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "thumbnailViewModel": {
+                    "thumbnailViewModel": {}
+                   },
+                   "stackedFrameData": {},
+                   "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+                  }
+                 }
+                }
+               },
+               {
+                "richItemRenderer": {
+                 "content": {
+                  "shortsLockupViewModel": {
+                   "entityId": "EB08AD9A9047BDCC",
+                   "accessibilityText": "Unfathomable intricacy arising from simple expressions, 75 thousand views - play Short",
+                   "onTap": {
+                    "innertubeCommand": {
+                     "commandMetadata": {
+                      "webCommandMetadata": {
+                       "url": "/shorts/PjoqI7yKpec",
+                       "webPageType": "WEB_PAGE_TYPE_SHORTS",
+                       "rootVe": 37414
+                      }
+                     },
+                     "reelWatchEndpoint": {
+                      "videoId": "PjoqI7yKpec",
+                      "playlistId": "UUSHYO_jab_esuFRV4b17AJtAw",
+                      "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+                      "loggingContext": {
+                       "vssLoggingContext": {
+                        "serializedContextData": "CgIIDBoaVVVTSFlPX2phYl9lc3VGUlY0YjE3QUp0QXc%3D"
+                       },
+                       "qoeLoggingContext": {
+                        "serializedContextData": "CgIIDA%3D%3D"
+                       }
+                      }
+                     }
+                    }
+                   },
+                   "indexInCollection": 0,
+                   "menuOnTapA11yLabel": "More actions",
+                   "overlayMetadata": {
+                    "primaryText": {
+                     "content": "Unfathomable intricacy arising from simple expressions"
+                    },
+                    "secondRow": {
+                     "metadataParts": [
+                      {
+                       "text": {
+                        "content": "75K views"
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "thumbnailViewModel": {
+                    "thumbnailViewModel": {}
+                   },
+                   "stackedFrameData": {},
+                   "titleTruncationStyle": "SHORTS_LOCKUP_TITLE_TRUNCATION_STYLE_UNKNOWN"
+                  }
+                 }
+                }
+               }
+              ],
+              "style": "RICH_GRID_STYLE_SHORTS_GRID_SLIM"
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      },
+      "tabIdentifier": "PL"
+     }
+    }
+   ]
+  }
+ },
+ "metadata": {
+  "playlistMetadataRenderer": {
+   "title": "Short videos",
+   "androidAppindexingLink": "android-app://com.google.android.youtube/http/www.youtube.com/playlist?list=UUSHYO_jab_esuFRV4b17AJtAw",
+   "iosAppindexingLink": "ios-app://544007664/vnd.youtube/www.youtube.com/playlist?list=UUSHYO_jab_esuFRV4b17AJtAw"
+  }
+ },
+ "sidebar": {
+  "playlistSidebarRenderer": {
+   "items": [
+    {
+     "playlistSidebarPrimaryInfoRenderer": {
+      "thumbnailRenderer": {
+       "playlistVideoThumbnailRenderer": {}
+      },
+      "title": {
+       "runs": [
+        {
+         "text": "Short videos",
+         "navigationEndpoint": {
+          "commandMetadata": {
+           "webCommandMetadata": {
+            "url": "/shorts/FRxrnyYaNuc",
+            "webPageType": "WEB_PAGE_TYPE_SHORTS",
+            "rootVe": 37414
+           }
+          },
+          "reelWatchEndpoint": {
+           "videoId": "FRxrnyYaNuc",
+           "playlistId": "UUSHYO_jab_esuFRV4b17AJtAw",
+           "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+           "loggingContext": {
+            "vssLoggingContext": {
+             "serializedContextData": "CgIIDBoaVVVTSFlPX2phYl9lc3VGUlY0YjE3QUp0QXc%3D"
+            },
+            "qoeLoggingContext": {
+             "serializedContextData": "CgIIDA%3D%3D"
+            }
+           }
+          }
+         }
+        }
+       ]
+      },
+      "stats": [
+       {
+        "runs": [
+         {
+          "text": "89"
+         },
+         {
+          "text": " videos"
+         }
+        ]
+       },
+       {
+        "simpleText": "116 views"
+       },
+       {
+        "runs": [
+         {
+          "text": "Last updated on "
+         },
+         {
+          "text": "Dec 11, 2026"
+         }
+        ]
+       }
+      ],
+      "thumbnailOverlays": [
+       {
+        "thumbnailOverlaySidePanelRenderer": {
+         "text": {
+          "simpleText": "PLAY ALL"
+         },
+         "icon": {
+          "iconType": "PLAY_ALL"
+         }
+        }
+       }
+      ],
+      "navigationEndpoint": {
+       "commandMetadata": {
+        "webCommandMetadata": {
+         "url": "/shorts/FRxrnyYaNuc",
+         "webPageType": "WEB_PAGE_TYPE_SHORTS",
+         "rootVe": 37414
+        }
+       },
+       "reelWatchEndpoint": {
+        "videoId": "FRxrnyYaNuc",
+        "playlistId": "UUSHYO_jab_esuFRV4b17AJtAw",
+        "sequenceProvider": "REEL_WATCH_SEQUENCE_PROVIDER_RPC",
+        "loggingContext": {
+         "vssLoggingContext": {
+          "serializedContextData": "CgIIDBoaVVVTSFlPX2phYl9lc3VGUlY0YjE3QUp0QXc%3D"
+         },
+         "qoeLoggingContext": {
+          "serializedContextData": "CgIIDA%3D%3D"
+         }
+        }
+       }
+      },
+      "showMoreText": {
+       "runs": [
+        {
+         "text": "Show more"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "playlistSidebarSecondaryInfoRenderer": {
+      "videoOwner": {
+       "videoOwnerRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "3Blue1Brown",
+           "navigationEndpoint": {
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "url": "/@3blue1brown",
+              "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+              "rootVe": 3611,
+              "apiUrl": "/youtubei/v1/browse"
+             }
+            },
+            "browseEndpoint": {
+             "browseId": "UCYO_jab_esuFRV4b17AJtAw",
+             "canonicalBaseUrl": "/@3blue1brown"
+            }
+           }
+          }
+         ]
+        },
+        "navigationEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "url": "/@3blue1brown",
+           "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+           "rootVe": 3611,
+           "apiUrl": "/youtubei/v1/browse"
+          }
+         },
+         "browseEndpoint": {
+          "browseId": "UCYO_jab_esuFRV4b17AJtAw",
+          "canonicalBaseUrl": "/@3blue1brown"
+         }
+        }
+       }
+      },
+      "button": {
+       "buttonRenderer": {
+        "style": "STYLE_DESTRUCTIVE",
+        "size": "SIZE_DEFAULT",
+        "isDisabled": false,
+        "text": {
+         "runs": [
+          {
+           "text": "Subscribe"
+          }
+         ]
+        },
+        "navigationEndpoint": {
+         "commandMetadata": {
+          "webCommandMetadata": {
+           "ignoreNavigation": true
+          }
+         },
+         "modalEndpoint": {
+          "modal": {
+           "modalWithTitleAndButtonRenderer": {
+            "title": {
+             "simpleText": "Want to subscribe to this channel?"
+            },
+            "content": {
+             "simpleText": "Sign in to subscribe to this channel."
+            },
+            "button": {
+             "buttonRenderer": {
+              "style": "STYLE_MONO_FILLED",
+              "size": "SIZE_DEFAULT",
+              "isDisabled": false,
+              "text": {
+               "simpleText": "Sign in"
+              },
+              "navigationEndpoint": {
+               "commandMetadata": {
+                "webCommandMetadata": {
+                 "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fplaylist%253Flist%253DUUSHYO_jab_esuFRV4b17AJtAw%26continue_action%3DQVBBeU1haHBQUExCTFhHemh0Qk5maVZjbEEzc3xBTnNnTVlSVjRBMWEwZTIycHkxbV9IZThYRGRmMHJUaTFwYVJ3Wk10bXMzdGRYS0Q3cHozSHRmeVV1YUxYbVpVQlFOd2NyWHU5WFlpa0dGbS1aM0s2T2tJeGpzZVdXN3JyRTdGT2I2dEZRU0UtTF9XeHlpb1h1eDk2NS05QldYd2UzWjFWdmExRXBsMWhEV1FaSVkzTy1YNl9TbUNYNlNzdmp6dVB6NFY0RTYtTGlVenZPQldhZS0zZTdN&hl=en&ec=66429",
+                 "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                 "rootVe": 83769
+                }
+               },
+               "signInEndpoint": {
+                "nextEndpoint": {
+                 "commandMetadata": {
+                  "webCommandMetadata": {
+                   "url": "/playlist?list=UUSHYO_jab_esuFRV4b17AJtAw",
+                   "webPageType": "WEB_PAGE_TYPE_PLAYLIST",
+                   "rootVe": 5754,
+                   "apiUrl": "/youtubei/v1/browse"
+                  }
+                 },
+                 "browseEndpoint": {
+                  "browseId": "VLUUSHYO_jab_esuFRV4b17AJtAw"
+                 }
+                },
+                "continueAction": "QVBBeU1haHBQUExCTFhHemh0Qk5maVZjbEEzc3xBTnNnTVlSVjRBMWEwZTIycHkxbV9IZThYRGRmMHJUaTFwYVJ3Wk10bXMzdGRYS0Q3cHozSHRmeVV1YUxYbVpVQlFOd2NyWHU5WFlpa0dGbS1aM0s2T2tJeGpzZVdXN3JyRTdGT2I2dEZRU0UtTF9XeHlpb1h1eDk2NS05QldYd2UzWjFWdmExRXBsMWhEV1FaSVkzTy1YNl9TbUNYNlNzdmp6dVB6NFY0RTYtTGlVenZPQldhZS0zZTdN",
+                "idamTag": "66429"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

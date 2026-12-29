@@ -1,0 +1,16 @@
+{
+ "x": {
+  "commentsHeaderRenderer": {
+   "countText": {
+    "runs": [
+     {
+      "text": "4,105"
+     },
+     {
+      "text": " Comments"
+     }
+    ]
+   }
+  }
+ }
+}

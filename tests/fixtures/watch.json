@@ -1,0 +1,849 @@
+{
+ "contents": {
+  "twoColumnWatchNextResults": {
+   "results": {
+    "results": {
+     "contents": [
+      {
+       "videoPrimaryInfoRenderer": {
+        "title": {
+         "runs": [
+          {
+           "text": "Vectors | Chapter 1, Essence of linear algebra"
+          }
+         ]
+        },
+        "viewCount": {
+         "videoViewCountRenderer": {
+          "viewCount": {
+           "simpleText": "13,553,743 views"
+          },
+          "shortViewCount": {
+           "simpleText": "13M views"
+          },
+          "originalViewCount": "0"
+         }
+        },
+        "videoActions": {
+         "menuRenderer": {
+          "items": [
+           {
+            "menuServiceItemRenderer": {
+             "text": {
+              "runs": [
+               {
+                "text": "Report"
+               }
+              ]
+             },
+             "icon": {
+              "iconType": "FLAG"
+             },
+             "serviceEndpoint": {
+              "showEngagementPanelEndpoint": {
+               "identifier": {
+                "tag": "PAabuse_report"
+               },
+               "globalConfiguration": {},
+               "engagementPanelPresentationConfigs": {
+                "engagementPanelPopupPresentationConfig": {
+                 "popupType": "PANEL_POPUP_TYPE_DIALOG"
+                }
+               }
+              }
+             }
+            }
+           }
+          ],
+          "topLevelButtons": [
+           {
+            "segmentedLikeDislikeButtonViewModel": {
+             "likeButtonViewModel": {
+              "likeButtonViewModel": {
+               "toggleButtonViewModel": {
+                "toggleButtonViewModel": {
+                 "defaultButtonViewModel": {
+                  "buttonViewModel": {
+                   "iconName": "LIKE",
+                   "title": "246K",
+                   "onTap": {
+                    "serialCommand": {
+                     "commands": [
+                      {
+                       "logGestureCommand": {
+                        "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                       }
+                      },
+                      {
+                       "innertubeCommand": {
+                        "commandMetadata": {
+                         "webCommandMetadata": {
+                          "ignoreNavigation": true
+                         }
+                        },
+                        "modalEndpoint": {
+                         "modal": {
+                          "modalWithTitleAndButtonRenderer": {
+                           "title": {
+                            "simpleText": "Like this video?"
+                           },
+                           "content": {
+                            "simpleText": "Sign in to make your opinion count."
+                           },
+                           "button": {
+                            "buttonRenderer": {
+                             "style": "STYLE_MONO_FILLED",
+                             "size": "SIZE_DEFAULT",
+                             "isDisabled": false,
+                             "text": {
+                              "simpleText": "Sign in"
+                             },
+                             "navigationEndpoint": {
+                              "commandMetadata": {
+                               "webCommandMetadata": {
+                                "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den&hl=en&ec=66426",
+                                "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                                "rootVe": 83769
+                               }
+                              },
+                              "signInEndpoint": {
+                               "nextEndpoint": {
+                                "commandMetadata": {
+                                 "webCommandMetadata": {
+                                  "sendPost": true,
+                                  "apiUrl": "/youtubei/v1/like/like"
+                                 }
+                                },
+                                "likeEndpoint": {
+                                 "status": "LIKE",
+                                 "target": {
+                                  "videoId": "fNk_zzaMoSs"
+                                 },
+                                 "likeParams": "Cg0KC2ZOa196emFNb1NzIAAyDAj8kM3ZBhDFxrmBAg%3D%3D"
+                                }
+                               },
+                               "idamTag": "66426"
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     ]
+                    }
+                   },
+                   "accessibilityText": "like this video along with 246,153 other people",
+                   "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+                   "isFullWidth": false,
+                   "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+                   "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+                   "accessibilityId": "id.video.like.button",
+                   "tooltip": "I like this"
+                  }
+                 },
+                 "identifier": "watch-like",
+                 "isTogglingDisabled": true
+                }
+               },
+               "likeStatusEntityKey": "EgtmTmtfenphTW9TcyA-KAE%3D",
+               "likeStatusEntity": {
+                "key": "EgtmTmtfenphTW9TcyA-KAE%3D",
+                "likeStatus": "INDIFFERENT"
+               }
+              }
+             },
+             "iconType": "LIKE_ICON_TYPE_UNKNOWN",
+             "likeCountEntity": {
+              "key": "unset_like_count_entity_key"
+             },
+             "dynamicLikeCountUpdateData": {
+              "updateStatusKey": "like_count_update_status_key",
+              "placeholderLikeCountValuesKey": "like_count_placeholder_values_key",
+              "updateDelayLoopId": "like_count_update_delay_loop_id",
+              "updateDelaySec": 5
+             },
+             "teasersOrderEntityKey": "EgtmTmtfenphTW9TcyD8AygB"
+            }
+           },
+           {
+            "buttonViewModel": {
+             "iconName": "SHARE",
+             "title": "Share",
+             "onTap": {
+              "serialCommand": {
+               "commands": [
+                {
+                 "logGestureCommand": {
+                  "gestureType": "GESTURE_EVENT_TYPE_LOG_GENERIC_CLICK"
+                 }
+                },
+                {
+                 "innertubeCommand": {
+                  "commandMetadata": {
+                   "webCommandMetadata": {
+                    "sendPost": true,
+                    "apiUrl": "/youtubei/v1/share/get_share_panel"
+                   }
+                  },
+                  "shareEntityServiceEndpoint": {
+                   "commands": [
+                    {
+                     "openPopupAction": {
+                      "popup": {
+                       "unifiedSharePanelRenderer": {
+                        "showLoadingSpinner": true
+                       }
+                      },
+                      "popupType": "DIALOG",
+                      "beReused": true
+                     }
+                    }
+                   ]
+                  }
+                 }
+                }
+               ]
+              }
+             },
+             "accessibilityText": "Share",
+             "style": "BUTTON_VIEW_MODEL_STYLE_MONO",
+             "isFullWidth": false,
+             "type": "BUTTON_VIEW_MODEL_TYPE_TONAL",
+             "buttonSize": "BUTTON_VIEW_MODEL_SIZE_DEFAULT",
+             "state": "BUTTON_VIEW_MODEL_STATE_ACTIVE",
+             "accessibilityId": "id.video.share.button",
+             "tooltip": "Share"
+            }
+           }
+          ],
+          "accessibility": {
+           "accessibilityData": {
+            "label": "More actions"
+           }
+          }
+         }
+        },
+        "dateText": {
+         "simpleText": "Aug 5, 2016"
+        },
+        "relativeDateText": {
+         "accessibility": {
+          "accessibilityData": {
+           "label": "10 years ago"
+          }
+         },
+         "simpleText": "10 years ago"
+        }
+       }
+      },
+      {
+       "videoSecondaryInfoRenderer": {
+        "owner": {
+         "videoOwnerRenderer": {
+          "title": {
+           "runs": [
+            {
+             "text": "3Blue1Brown",
+             "navigationEndpoint": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "/@3blue1brown",
+                "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+                "rootVe": 3611,
+                "apiUrl": "/youtubei/v1/browse"
+               }
+              },
+              "browseEndpoint": {
+               "browseId": "UCYO_jab_esuFRV4b17AJtAw",
+               "canonicalBaseUrl": "/@3blue1brown"
+              }
+             }
+            }
+           ]
+          },
+          "navigationEndpoint": {
+           "commandMetadata": {
+            "webCommandMetadata": {
+             "url": "/@3blue1brown",
+             "webPageType": "WEB_PAGE_TYPE_CHANNEL",
+             "rootVe": 3611,
+             "apiUrl": "/youtubei/v1/browse"
+            }
+           },
+           "browseEndpoint": {
+            "browseId": "UCYO_jab_esuFRV4b17AJtAw",
+            "canonicalBaseUrl": "/@3blue1brown"
+           }
+          },
+          "subscriberCountText": {
+           "accessibility": {
+            "accessibilityData": {
+             "label": "8.86 million subscribers"
+            }
+           },
+           "simpleText": "8.86M subscribers"
+          },
+          "badges": [
+           {
+            "metadataBadgeRenderer": {
+             "icon": {
+              "iconType": "CHECK_CIRCLE_THICK"
+             },
+             "style": "BADGE_STYLE_TYPE_VERIFIED",
+             "tooltip": "Verified",
+             "accessibilityData": {
+              "label": "Verified"
+             }
+            }
+           }
+          ]
+         }
+        },
+        "showMoreText": {
+         "simpleText": "...more"
+        },
+        "showLessText": {
+         "simpleText": "Show less"
+        },
+        "defaultExpanded": false,
+        "descriptionCollapsedLines": 3,
+        "showMoreCommand": {
+         "commandExecutorCommand": {
+          "commands": [
+           {
+            "changeEngagementPanelVisibilityAction": {
+             "targetId": "engagement-panel-structured-description",
+             "visibility": "ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"
+            }
+           },
+           {
+            "scrollToEngagementPanelCommand": {
+             "targetId": "engagement-panel-structured-description"
+            }
+           }
+          ]
+         }
+        },
+        "showLessCommand": {
+         "changeEngagementPanelVisibilityAction": {
+          "targetId": "engagement-panel-structured-description",
+          "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+         }
+        },
+        "attributedDescription": {
+         "content": "Beginning the linear algebra series with the basics.\nHelp fund future projects:   / 3blue1brown  \n\nMusic: https://vincerubinetti.bandcamp.com/t...\n\nThanks to Elo Marie Viennot and Ambros Gleixner from HTW Berlin (www.htw-berlin.de) for contributing German translations and dubbing.\n\nThanks also to these viewers for their contributions to the subtitles\nArabic: @Cewkins, Hazem\nBengali: Md Rasheduzzaman\nCzech: @Chnapak\nGreek: Nikolaos Tsagkas\nHebrew: Omer Tuchfeld\nItalian: mattiacolucci\nSpanish: Juan Carlos Largo\nThai: own doggoV●ᴥ●V\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate.  And you know the drill with YouTube, if you want to stay posted about new videos, subscribe, and click the bell to receive notifications (if you're into that).\n\nIf you are new to this channel and want to see more, a good place to start is this playlist: https://goo.gl/WmnCQZ\n\nVarious social media stuffs:\nWebsite: https://www.3blue1brown.com\nTwitter:   / 3blue1brown  \nPatreon:   / 3blue1brown  \nFacebook:   / 3blue1brown  \nReddit:   / 3blue1brown  ",
+         "commandRuns": [
+          {
+           "startIndex": 80,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.patreon.com%2F3blue1brown&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.patreon.com%2F3blue1brown&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Patreon Channel Link: 3blue1brown"
+            }
+           }
+          },
+          {
+           "startIndex": 106,
+           "length": 40,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fvincerubinetti.bandcamp.com%2Ftrack%2Fgrants-etude&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fvincerubinetti.bandcamp.com%2Ftrack%2Fgrants-etude&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 894,
+           "length": 21,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fgoo.gl%2FWmnCQZ&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fgoo.gl%2FWmnCQZ&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 955,
+           "length": 27,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.3blue1brown.com%2F&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.3blue1brown.com%2F&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           }
+          },
+          {
+           "startIndex": 992,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Ftwitter.com%2F3Blue1Brown&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Ftwitter.com%2F3Blue1Brown&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Twitter Channel Link: 3Blue1Brown"
+            }
+           }
+          },
+          {
+           "startIndex": 1019,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fpatreon.com%2F3blue1brown&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fpatreon.com%2F3blue1brown&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Patreon Channel Link: 3blue1brown"
+            }
+           }
+          },
+          {
+           "startIndex": 1047,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.facebook.com%2F3blue1brown&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.facebook.com%2F3blue1brown&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Facebook Channel Link: 3blue1brown"
+            }
+           }
+          },
+          {
+           "startIndex": 1073,
+           "length": 17,
+           "onTap": {
+            "innertubeCommand": {
+             "commandMetadata": {
+              "webCommandMetadata": {
+               "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.reddit.com%2Fr%2F3Blue1Brown&v=fNk_zzaMoSs",
+               "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+               "rootVe": 83769
+              }
+             },
+             "urlEndpoint": {
+              "url": "https://www.youtube.com/redirect?event=video_description&q=https%3A%2F%2Fwww.reddit.com%2Fr%2F3Blue1Brown&v=fNk_zzaMoSs",
+              "target": "TARGET_NEW_WINDOW",
+              "nofollow": true
+             }
+            }
+           },
+           "onTapOptions": {
+            "accessibilityInfo": {
+             "accessibilityLabel": "Reddit Channel Link: 3Blue1Brown"
+            }
+           }
+          }
+         ],
+         "decorationRuns": [
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 80,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 992,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 1019,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 1047,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          },
+          {
+           "textDecorator": {
+            "highlightTextDecorator": {
+             "startIndex": 1073,
+             "length": 17,
+             "backgroundCornerRadius": 8,
+             "bottomPadding": 1,
+             "highlightTextDecoratorExtensions": {
+              "highlightTextDecoratorColorMapExtension": {
+               "colorMap": [
+                {
+                 "key": "USER_INTERFACE_THEME_DARK",
+                 "value": 452984831
+                },
+                {
+                 "key": "USER_INTERFACE_THEME_LIGHT",
+                 "value": 218103808
+                }
+               ]
+              }
+             }
+            }
+           }
+          }
+         ]
+        },
+        "headerRuns": [
+         {
+          "startIndex": 0,
+          "length": 80,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 80,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 97,
+          "length": 9,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 106,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 146,
+          "length": 748,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 894,
+          "length": 21,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 915,
+          "length": 40,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 955,
+          "length": 27,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 982,
+          "length": 10,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 992,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1009,
+          "length": 10,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1019,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1036,
+          "length": 11,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1047,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1064,
+          "length": 9,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         },
+         {
+          "startIndex": 1073,
+          "length": 17,
+          "headerMapping": "ATTRIBUTED_STRING_HEADER_MAPPING_UNSPECIFIED"
+         }
+        ]
+       }
+      },
+      {
+       "itemSectionRenderer": {
+        "contents": [
+         {
+          "continuationItemRenderer": {
+           "trigger": "CONTINUATION_TRIGGER_ON_ITEM_SHOWN",
+           "continuationEndpoint": {
+            "commandMetadata": {
+             "webCommandMetadata": {
+              "sendPost": true,
+              "apiUrl": "/youtubei/v1/next"
+             }
+            },
+            "continuationCommand": {
+             "token": "Eg0SC2ZOa196emFNb1NzGAYyJSIRIgtmTmtfenphTW9TczAAeAJCEGNvbW1lbnRzLXNlY3Rpb24%3D",
+             "request": "CONTINUATION_REQUEST_TYPE_WATCH_NEXT"
+            }
+           }
+          }
+         }
+        ],
+        "header": {
+         "commentsHeaderRenderer": {
+          "countText": {
+           "runs": [
+            {
+             "text": "Comments"
+            }
+           ]
+          },
+          "screenReaderOnly": true
+         }
+        },
+        "sectionIdentifier": "comment-item-section",
+        "targetId": "comments-section"
+       }
+      }
+     ]
+    }
+   },
+   "autoplay": {
+    "autoplay": {
+     "sets": [
+      {
+       "mode": "NORMAL",
+       "autoplayVideo": {
+        "commandMetadata": {
+         "webCommandMetadata": {
+          "url": "/watch?v=k7RM-ot2NWY&pp=QAFIAQ%3D%3D",
+          "webPageType": "WEB_PAGE_TYPE_WATCH",
+          "rootVe": 3832
+         }
+        },
+        "watchEndpoint": {
+         "videoId": "k7RM-ot2NWY",
+         "watchEndpointSupportedPrefetchConfig": {
+          "prefetchHintConfig": {
+           "prefetchPriority": 0,
+           "countdownUiRelativeSecondsPrefetchCondition": -3
+          }
+         }
+        }
+       }
+      }
+     ],
+     "countDownSecs": 5
+    }
+   }
+  }
+ },
+ "engagementPanels": [
+  {
+   "engagementPanelSectionListRenderer": {
+    "panelIdentifier": "engagement-panel-comments-section",
+    "header": {
+     "engagementPanelTitleHeaderRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Comments"
+        }
+       ]
+      },
+      "contextualInfo": {
+       "runs": [
+        {
+         "text": "4.1K"
+        }
+       ]
+      },
+      "visibilityButton": {
+       "buttonRenderer": {
+        "style": "STYLE_DEFAULT",
+        "size": "SIZE_DEFAULT",
+        "icon": {
+         "iconType": "CLOSE"
+        },
+        "accessibilityData": {
+         "accessibilityData": {
+          "label": "Close"
+         }
+        },
+        "command": {
+         "hideEngagementPanelEndpoint": {
+          "panelIdentifier": "engagement-panel-comments-section"
+         }
+        }
+       }
+      }
+     }
+    },
+    "veType": 76278,
+    "targetId": "engagement-panel-comments-section",
+    "visibility": "ENGAGEMENT_PANEL_VISIBILITY_HIDDEN"
+   }
+  }
+ ]
+}
