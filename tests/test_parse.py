@@ -60,9 +60,8 @@ def test_watch_page():
     assert video.published == "2016-08-05"
     assert video.views > 13_000_000
     assert video.likes % 1000  # the exact count, not the "246K" on the button
-    assert video.comments == 4100  # rounded here; the comment section has it exactly
     assert parse.comments_token(page("watch"))
-    assert parse.exact_comments(page("comments")) > 4100
+    assert parse.comments(page("comments")) == 4105
 
 
 def test_shortened_links_in_descriptions_are_restored():
@@ -93,8 +92,30 @@ def test_live_and_upcoming_have_no_view_count():
     assert upcoming.note == "Scheduled for Jan 20, 2027"
 
 
-def test_unknown_likes_are_none_not_zero():
+def test_hidden_likes_are_none_and_no_likes_are_zero():
+    source = page("watch_no_likes")
     assert watch("watch_no_likes").likes is None
+    button = parse.find(source, "likeButtonViewModel")
+    parse.find(button, "buttonViewModel")["title"] = "0"
+    video = Video(1, "x")
+    parse.apply_details(video, source)
+    assert video.likes == 0
+
+
+def test_view_count_is_not_taken_for_the_channel():
+    # When all videos are the playlist owner's, YouTube leaves the channel row out.
+    source = page("playlist_first")
+    for rows in parse.find_all(source["contents"], "metadataRows"):
+        del rows[:-1]
+    assert parse.playlist_items(source)[0][0].channel is None
+
+
+def test_video_streamed_hours_ago_has_a_date():
+    assert watch("watch_hours_ago").published
+
+
+def test_social_link_chips_become_urls():
+    assert "https://www.instagram.com/p/CuChqFXs08M/" in watch("watch_chips").description
 
 
 def test_unavailable_videos_keep_the_reason():

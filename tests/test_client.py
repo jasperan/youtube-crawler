@@ -45,3 +45,13 @@ def test_gives_up(server, status, error, hits):
     with pytest.raises(error):
         client.Client(backoff=0).youtube("next")
     assert server.hits == hits
+
+
+def test_dislikes_are_spaced_out(monkeypatch):
+    waits = []
+    monkeypatch.setattr(client.time, "monotonic", lambda: 100.0)
+    monkeypatch.setattr(client.time, "sleep", waits.append)
+    monkeypatch.setattr(client.Client, "_json", lambda self, request: {"dislikes": 5})
+    c = client.Client()
+    assert [c.dislikes("a"), c.dislikes("b"), c.dislikes("c")] == [5, 5, 5]
+    assert waits == pytest.approx([0, client.DISLIKES_INTERVAL, 2 * client.DISLIKES_INTERVAL])

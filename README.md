@@ -55,8 +55,8 @@ youtube-crawler https://www.youtube.com/@3blue1brown/videos -o videos.csv
 youtube-crawler https://www.youtube.com/@3blue1brown/shorts -o shorts.csv
 ```
 
-Continue a crawl that was interrupted, or add the videos that are new since the last time. Finished videos are kept as
-they are, so run without `--resume` to refresh the counts.
+An unfinished crawl is saved every 30 seconds and on Ctrl-C. `--resume` continues it, or adds the videos that are new since
+the last time. It keeps finished videos as they are; run without it to refresh the counts.
 
 ```sh
 youtube-crawler @3blue1brown -o all.csv --resume
@@ -74,7 +74,7 @@ $ youtube-crawler PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab -q | jq -r '[.likes, .title
 | Option | |
 |---|---|
 | `-o FILE`, `-f FORMAT` | Write to a file; choose `csv`, `json` or `jsonl` yourself |
-| `--list-only` | Titles, channels and lengths only. One request per 100 videos instead of one or two per video |
+| `--list-only` | Titles, channels and lengths only. One request per 100 videos instead of two per video |
 | `--dislikes` | Add estimated dislikes, see below |
 | `--resume` | Keep the finished videos in the file and fetch the rest |
 | `--limit N` | Only the first N videos |
@@ -105,23 +105,22 @@ for video in playlist.videos:
 | `note` | Why a video is unavailable or failed, how many are watching a live one, when an upcoming one starts |
 | `description` | In full, with the links that YouTube shortens for display (`https://example.com/pa...`) restored |
 
-An empty value means YouTube does not show it, for example when the owner hides the likes or turns comments off. It never
-stands for zero.
+An empty value means YouTube does not show it: the owner hides the likes or turned comments off, a video in the `/shorts`
+tab of a channel has no length. It never stands for zero.
 
-**Deleted and private videos are included** with status `unavailable` and the reason YouTube gives. This is a real
-450-video music playlist from 2019, which has lost 45 of them:
+**Deleted and private videos are included** with status `unavailable` and, when YouTube sends it, the reason. A
+450-video music playlist started in 2019 turned out to have lost 45 of its videos:
 
 ```console
-$ youtube-crawler PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO -q | jq -r 'select(.status == "unavailable") | .note' | sort | uniq -c | sort -rn
-     34 YouTube gives no reason
-      7 This video is no longer available because the YouTube account associated with this video has been terminated.
-      1 This video is no longer available due to a privacy claim by a third party
-      1 It was removed following a copyright removal request by Warner Music Group
-      1 It was removed following a copyright removal request by Lakeshore Records
-      1 It was removed following a copyright removal request by Bensound
+$ youtube-crawler PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO -o music.jsonl
+asd (450 videos)
+450 videos, 45 unavailable -> music.jsonl
+$ jq -r 'select(.position == 22) | .note' music.jsonl
+This video is no longer available because the YouTube account associated with this video has been terminated.
 ```
 
-That crawl took about a minute.
+That crawl took 80 seconds. If you crawl again into the same file later, a video deleted in the meantime keeps the title and
+the numbers it had.
 
 **Dislikes are estimates.** YouTube stopped publishing them in 2021. `--dislikes` asks
 [Return YouTube Dislike](https://returnyoutubedislike.com), which extrapolates from the users of its extension. It is off
@@ -129,13 +128,13 @@ by default because it sends the video IDs to that service, and that service acce
 
 ## Limits
 
-- It reads the endpoints that youtube.com itself uses. They are undocumented and change without notice. When the crawl
-  finds fewer videos than YouTube counts it says so, and when it cannot read the page it stops with an error instead of
-  writing an empty file. A [weekly test](.github/workflows/live.yml) against the real site watches for changes.
+- It reads the endpoints that youtube.com itself uses. They are undocumented and change without notice. A crawl
+  that finds fewer videos than YouTube counts ends with an error (exit status 1), and one that finds none writes no file. A [weekly test](.github/workflows/live.yml) against the real site watches for changes.
 - YouTube's terms restrict automated access. If you need a supported interface, use the official
   [YouTube Data API](https://developers.google.com/youtube/v3), which needs a key and has a daily quota.
 - Only public and unlisted playlists. Mixes, Watch later and Liked videos exist only for the signed-in user.
 - Titles arrive in English when the owner has added an English translation.
+- Titles are written to the CSV as they are. Some start with `=`, which a spreadsheet may take for a formula.
 - If YouTube answers "too many requests", the crawl stops and saves what it has. Wait, then use `--resume`.
 
 ## Coming from the 2019 script

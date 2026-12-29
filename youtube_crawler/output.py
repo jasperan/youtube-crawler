@@ -36,8 +36,26 @@ def render(playlist: Playlist, fmt: str) -> str:
     return out.getvalue()
 
 
+def check_writable(path: Path) -> None:
+    """Raise OSError now rather than after a long crawl."""
+    if path.is_dir():
+        raise IsADirectoryError(f"{path} is a directory")
+    if path.exists() and not os.access(path, os.W_OK):
+        raise PermissionError(f"{path} is not writable")
+    if replaceable(path):
+        with tempfile.TemporaryFile(dir=path.resolve().parent):
+            pass
+
+
+def replaceable(path: Path) -> bool:
+    return path.is_file() or not path.exists()  # not /dev/stdout or a named pipe
+
+
 def save(path: Path, content: str) -> None:
     """Replace the file in one step, so a crash never leaves half of it."""
+    if not replaceable(path):
+        path.write_text(content, encoding="utf-8")
+        return
     path = path.resolve()  # keep a symlink a symlink
     fd, temp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.")
     try:
@@ -54,23 +72,23 @@ def save(path: Path, content: str) -> None:
 
 def load(path: Path, fmt: str) -> list[Video]:
     """Read back a file written by ``render``. Raises ValueError for anything else."""
-    with path.open(encoding="utf-8", newline="") as f:
-        if fmt == "csv":
-            csv.field_size_limit(10**9)
-            rows = [{k: v if v != "" else None for k, v in r.items()} for r in csv.DictReader(f)]
-        elif fmt == "json":
-            rows = json.load(f)["videos"]
-        else:
-            rows = [json.loads(line) for line in f]
     names = {f.name for f in fields(Video)}
     try:
+        with path.open(encoding="utf-8", newline="") as f:
+            if fmt == "csv":
+                csv.field_size_limit(10**9)
+                rows = [{k: v if v != "" else None for k, v in r.items()} for r in csv.DictReader(f)]
+            elif fmt == "json":
+                rows = json.load(f)["videos"]
+            else:
+                rows = [json.loads(line) for line in f]
         return [
             Video(
                 **{k: int(v) if k in _INTEGERS and v is not None else v for k, v in r.items() if k in names}
             )
             for r in rows
         ]
-    except (TypeError, AttributeError) as e:
+    except (LookupError, TypeError, AttributeError, csv.Error) as e:
         raise ValueError(str(e)) from e
 
 
@@ -86,15 +104,19 @@ def width(value: str) -> int:
     )
 
 
-def fit(value: str, size: int, right: bool = False) -> str:
-    # A title is remote text: never let it send escape sequences to the terminal.
-    value = "".join(c if c.isprintable() else " " for c in value)
+def printable(value: str) -> str:
+    """Titles are remote text: never let them send escape sequences to the terminal."""
+    return "".join(c if c.isprintable() else " " for c in value)
+
+
+def fit(value: str, size: int) -> str:
+    """Cut or pad to exactly ``size`` columns."""
+    value = printable(value)
     if width(value) > size:
         while value and width(value) > size - 1:
             value = value[:-1]
         value += "…"
-    pad = " " * (size - width(value))
-    return pad + value if right else value + pad
+    return value + " " * (size - width(value))
 
 
 def clock(total: int | None) -> str:
@@ -120,7 +142,12 @@ def table(videos: list[Video], columns: int, details: bool, dislikes: bool) -> s
         spec.append(("~DISLIKES", lambda v: count(v.dislikes_estimate)))
     cells = [[name for name, _ in spec]] + [[get(v) for _, get in spec] for v in videos]
     sizes = [max(len(r[i]) for r in cells) for i in range(len(spec))]
-    room = max(20, columns - sum(sizes) - 2 * len(sizes))
+    # On a narrow terminal give up length, then date, so that lines do not wrap.
+    while columns - sum(sizes) - 2 * len(sizes) < 20 and len(sizes) > 2:
+        del sizes[1]
+        for r in cells:
+            del r[1]
+    room = max(10, columns - sum(sizes) - 2 * len(sizes))
     titles = ["TITLE"] + [_label(v) for v in videos]
     lines = []
     for title, r in zip(titles, cells, strict=True):

@@ -129,7 +129,9 @@ def _lockup(item: dict) -> Video:
     meta = item.get("metadata", {}).get("lockupMetadataViewModel", {})
     video = Video(0, item["contentId"], title=text(meta.get("title")))
     rows = find(meta.get("metadata"), "metadataRows", default=[])
-    if video.title and rows:
+    # The first row names the owner only when there is a second one with the views; a playlist
+    # whose videos are all its owner's has just the views.
+    if video.title and len(rows) > 1:
         owner = find(rows[0], "text", default={})
         video.channel = text(owner)
         video.channel_id = find(owner, "browseId")
@@ -153,7 +155,7 @@ def apply_details(video: Video, page: dict) -> None:
         reason = find(contents, "backgroundPromoRenderer", default={})
         reason = text(reason.get("bodyText")) or text(reason.get("title"))
         if reason or not video.title:
-            video.status, video.note = "unavailable", reason or "YouTube gives no reason"
+            video.status, video.note = "unavailable", reason
         else:
             video.status, video.note = "failed", "YouTube sent a watch page without the video"
         return
@@ -179,33 +181,28 @@ def apply_details(video: Video, page: dict) -> None:
         video.published = iso_date(date)
         video.views = number(count)
     video.likes = _likes(primary)
-    video.comments = _comments(page)
 
 
 def _likes(primary: dict) -> int | None:
+    button = find(primary, "likeButtonViewModel")
     # Exact, while the visible label is rounded: "like this video along with 246,152 other people"
-    for label in find_all(find(primary, "likeButtonViewModel"), "accessibilityText"):
+    for label in find_all(button, "accessibilityText"):
         if match := re.search(r"along with ([\d,]+) other", label):
             return number(match[1])
-    return None
-
-
-def _comments(page: dict) -> int | None:
-    for panel in find_all(page.get("engagementPanels"), "engagementPanelTitleHeaderRenderer"):
-        if text(panel.get("title")) == "Comments":
-            return number(text(panel.get("contextualInfo")))
-    return None
+    # Few likes have no such sentence, but then the label is exact. "Like" means they are hidden.
+    label = find(button, "title")
+    return int(label) if isinstance(label, str) and label.isdecimal() else None
 
 
 def comments_token(page: dict) -> str | None:
-    """Token of the comment section, whose heading has the exact count."""
+    """Token of the comment section, or None when comments are off."""
     for section in find_all(page.get("contents"), "itemSectionRenderer"):
         if section.get("sectionIdentifier") == "comment-item-section":
             return find(section, "token")
     return None
 
 
-def exact_comments(section: dict) -> int | None:
+def comments(section: dict) -> int | None:
     return number(text(find(section, "commentsHeaderRenderer", default={}).get("countText")))
 
 

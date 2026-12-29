@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import re
+import threading
 from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import replace
 from urllib.parse import parse_qs, urlsplit
 
 from . import parse
@@ -11,7 +13,15 @@ from .models import Playlist, Video
 
 SHOW_UNAVAILABLE = "wgYCCAA="
 # A channel's uploads are playlists too: UC<id> is the channel, UU<id> its uploads, and so on.
-CHANNEL_TABS = {"videos": "UULF", "shorts": "UUSH", "streams": "UULV"}
+CHANNEL_TABS = {"": "UU", "featured": "UU", "videos": "UULF", "shorts": "UUSH", "streams": "UULV"}
+# What reading a page raises when YouTube has changed its format.
+FORMAT_ERRORS = (LookupError, TypeError, AttributeError, ValueError)
+FORMAT_CHANGED = (
+    "the page format has probably changed. "
+    "Please report it: https://github.com/jasperan/youtube-crawler/issues"
+)
+NO_REASON = "YouTube sent no reason"
+REASON_TRIES = 3  # YouTube leaves out why a video is unavailable at random
 
 
 def crawl(
@@ -40,10 +50,14 @@ def playlist_id(target: str, client: Client) -> str:
         return target
     if target.startswith("@"):
         target = "https://www.youtube.com/" + target
-    url = urlsplit(target if "://" in target else "https://" + target)
-    host = (url.hostname or "").lower()
+    try:
+        url = urlsplit(target if "://" in target else "https://" + target)
+        host = (url.hostname or "").lower()
+    except ValueError as e:
+        raise YouTubeError(f"not a valid URL: {target}") from e
     if host != "youtu.be" and host != "youtube.com" and not host.endswith(".youtube.com"):
-        raise YouTubeError(f"not a YouTube playlist or channel: {target}")
+        hint = f" (for the channel, write @{target})" if re.fullmatch(r"[\w.-]+", target) else ""
+        raise YouTubeError(f"not a YouTube playlist or channel: {target or 'empty'}{hint}")
     if "list" in (query := parse_qs(url.query)):
         return query["list"][0]
     parts = [p for p in url.path.split("/") if p]
@@ -52,7 +66,8 @@ def playlist_id(target: str, client: Client) -> str:
             "that link has no playlist in it (no list=...). If it had one, put the URL in quotes: "
             "the shell cuts it at the first &"
         )
-    channel = None
+    if parts[0] == "browse" and parts[-1].startswith("VL"):  # YouTube Music
+        return parts[-1][2:]
     if parts[0] == "channel" and len(parts) > 1:
         channel, tab = parts[1], parts[2:]
     else:
@@ -67,7 +82,9 @@ def playlist_id(target: str, client: Client) -> str:
         channel = parse.find(page, "browseId")
     if not channel or not channel.startswith("UC"):
         raise YouTubeError(f"no such channel: {target}")
-    return CHANNEL_TABS.get(tab[0] if tab else "", "UU") + channel[2:]
+    if (name := tab[0] if tab else "") not in CHANNEL_TABS:
+        raise YouTubeError(f"cannot crawl the {name} tab of a channel, only videos, shorts and streams")
+    return CHANNEL_TABS[name] + channel[2:]
 
 
 def list_videos(
@@ -87,26 +104,28 @@ def list_videos(
     if error := parse.playlist_error(page):
         hint = " Mixes (RD...), Watch later and Liked videos only exist for the signed-in user."
         raise YouTubeError(f"YouTube says: {error}{hint if pid[:2] in ('RD', 'WL', 'LL') else ''}")
-    playlist = Playlist(pid, *parse.playlist_header(page))
-    seen = set()
-    while True:
-        videos, token = parse.playlist_items(page)
-        playlist.videos += videos
-        on_page(playlist)
-        if not token or token in seen or (limit and len(playlist.videos) >= limit):
-            break
-        seen.add(token)
-        page = client.youtube("browse", continuation=token)
+    try:
+        playlist = Playlist(pid, *parse.playlist_header(page))
+        seen = set()
+        while True:
+            videos, token = parse.playlist_items(page)
+            playlist.videos += videos
+            on_page(playlist)
+            if not token or token in seen or (limit and len(playlist.videos) >= limit):
+                break
+            seen.add(token)
+            page = client.youtube("browse", continuation=token)
+    except NotFound as e:
+        raise YouTubeError(f"YouTube broke off the list after {len(playlist.videos)} videos") from e
+    except FORMAT_ERRORS as e:
+        raise YouTubeError(f"cannot read the playlist ({e!r}); {FORMAT_CHANGED}") from e
+    if not playlist.videos and playlist.expected != 0:
+        raise YouTubeError(f"no videos found where YouTube reports some; {FORMAT_CHANGED}")
     if limit:
         del playlist.videos[limit:]
     for position, video in enumerate(playlist.videos, 1):
         video.position = position
         video.channel = video.channel or (playlist.channel if video.title else None)
-    if not playlist.videos and playlist.expected != 0:
-        raise YouTubeError(
-            "no videos found where YouTube reports some; the page format has probably changed. "
-            "Please report it: https://github.com/jasperan/youtube-crawler/issues"
-        )
     return playlist
 
 
@@ -116,23 +135,26 @@ def fetch_details(
     """Fill in the videos in place, yielding each one when it is done (not in playlist order).
 
     Stops with an exception when YouTube blocks or cannot be reached: the rest would fail too.
+    A video that was not finished keeps the status "listed".
     """
     client = client or Client()
+    no_dislikes = threading.Event()
 
     def fetch(video: Video) -> Video:
+        result = replace(video)
         try:
-            page = client.youtube("next", videoId=video.id)
-            parse.apply_details(video, page)
-            # The watch page rounds from 1,000 up ("4.1K"); the comment section does not.
-            if (video.comments or 0) >= 1000 and (token := parse.comments_token(page)):
-                section = client.youtube("next", continuation=token)
-                video.comments = parse.exact_comments(section) or video.comments
-            if dislikes and video.status == "ok":
-                video.dislikes_estimate = client.dislikes(video.id)
+            _watch_page(result, client)
         except (Blocked, NetworkError):
             raise
-        except YouTubeError as e:
-            video.status, video.note = "failed", str(e)
+        except (YouTubeError, *FORMAT_ERRORS) as e:
+            result.status = "failed"
+            result.note = str(e) if isinstance(e, YouTubeError) else f"unexpected page format: {e!r}"
+        if dislikes and result.status == "ok" and not no_dislikes.is_set():
+            try:
+                result.dislikes_estimate = client.dislikes(video.id)
+            except YouTubeError:  # an optional extra: do without it for the rest of the crawl
+                no_dislikes.set()
+        vars(video).update(vars(result))
         return video
 
     pool = ThreadPoolExecutor(workers)
@@ -141,3 +163,16 @@ def fetch_details(
             yield future.result()
     finally:
         pool.shutdown(wait=True, cancel_futures=True)
+
+
+def _watch_page(video: Video, client: Client) -> None:
+    for _ in range(REASON_TRIES):
+        page = client.youtube("next", videoId=video.id)
+        parse.apply_details(video, page)
+        if video.status != "unavailable" or video.note:
+            break
+    else:
+        video.note = NO_REASON
+    if video.status == "ok" and (token := parse.comments_token(page)):
+        # The watch page rounds the count ("4.1K"); the heading of the comment section does not.
+        video.comments = parse.comments(client.youtube("next", continuation=token))
