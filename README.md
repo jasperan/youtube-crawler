@@ -5,9 +5,8 @@ likes and comment count of every video. No API key, no login, no browser.
 
 ```console
 $ youtube-crawler "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
-[K[KEssence of linear algebra (16 videos)
-
-[K #  TITLE                                                    LENGTH   PUBLISHED       VIEWS    LIKES
+Essence of linear algebra (16 videos)
+ #  TITLE                                                    LENGTH   PUBLISHED       VIEWS    LIKES
  1  Vectors | Chapter 1, Essence of linear algebra             9:52  2016-08-05  13,553,773  246,153
  2  Linear combinations, span, and basis vectors | Chapter…    9:59  2016-08-06   7,803,070  149,310
  3  Linear transformations and matrices | Chapter 3, Essen…   10:59  2016-08-07   7,514,620  155,016
