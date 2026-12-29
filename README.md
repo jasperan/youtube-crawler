@@ -5,25 +5,8 @@ likes and comment count of every video. No API key, no login, no browser.
 
 ```console
 $ youtube-crawler "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
-[Klisting 16/16 videos
-[KEssence of linear algebra (16 videos)
+[K[KEssence of linear algebra (16 videos)
 
-[K1/16 videos, 0:12 left
-[K2/16 videos, 0:06 left
-[K3/16 videos, 0:04 left
-[K4/16 videos, 0:03 left
-[K5/16 videos, 0:03 left
-[K6/16 videos, 0:02 left
-[K7/16 videos, 0:02 left
-[K8/16 videos, 0:02 left
-[K9/16 videos, 0:02 left
-[K10/16 videos, 0:01 left
-[K11/16 videos, 0:01 left
-[K12/16 videos, 0:01 left
-[K13/16 videos, 0:01 left
-[K14/16 videos, 0:00 left
-[K15/16 videos, 0:00 left
-[K16/16 videos, 0:00 left
 [K #  TITLE                                                    LENGTH   PUBLISHED       VIEWS    LIKES
  1  Vectors | Chapter 1, Essence of linear algebra             9:52  2016-08-05  13,553,773  246,153
  2  Linear combinations, span, and basis vectors | Chapter…    9:59  2016-08-06   7,803,070  149,310
@@ -143,7 +126,7 @@ That crawl took about a minute.
 
 **Dislikes are estimates.** YouTube stopped publishing them in 2021. `--dislikes` asks
 [Return YouTube Dislike](https://returnyoutubedislike.com), which extrapolates from the users of its extension. It is off
-by default because it sends the video IDs to that service, and it is limited to 100 videos a minute.
+by default because it sends the video IDs to that service, and that service accepts 100 requests a minute and 10,000 a day.
 
 ## Limits
 
