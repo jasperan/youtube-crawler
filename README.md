@@ -108,8 +108,8 @@ for video in playlist.videos:
 An empty value means YouTube does not show it: the owner hides the likes or turned comments off, a video in the `/shorts`
 tab of a channel has no length. It never stands for zero.
 
-**Deleted and private videos are included** with status `unavailable` and, when YouTube sends it, the reason. A
-450-video music playlist started in 2019 turned out to have lost 45 of its videos:
+**Deleted and private videos are included** with status `unavailable` and, when YouTube sends it, the reason. The
+450-video music playlist that the 2019 version of this script was written for has lost 45 of its videos:
 
 ```console
 $ youtube-crawler PLpC8pNAHN_NLqT0TExv76jMTdhpQ72hCO -o music.jsonl
@@ -129,7 +129,8 @@ by default because it sends the video IDs to that service, and that service acce
 ## Limits
 
 - It reads the endpoints that youtube.com itself uses. They are undocumented and change without notice. A crawl
-  that finds fewer videos than YouTube counts ends with an error (exit status 1), and one that finds none writes no file. A [weekly test](.github/workflows/live.yml) against the real site watches for changes.
+  that finds fewer videos than YouTube counts ends with an error (exit status 1), and one that finds none writes no
+  file. A [weekly test](.github/workflows/live.yml) against the real site watches for changes.
 - YouTube's terms restrict automated access. If you need a supported interface, use the official
   [YouTube Data API](https://developers.google.com/youtube/v3), which needs a key and has a daily quota.
 - Only public and unlisted playlists. Mixes, Watch later and Liked videos exist only for the signed-in user.
